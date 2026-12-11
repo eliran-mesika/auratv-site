@@ -1,9 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://auratv.mesikalabs.com/</loc><lastmod>2026-06-01</lastmod></url>
+  <url><loc>https://auratv.mesikalabs.com/</loc></url>
   <url><loc>https://auratv.mesikalabs.com/support/</loc></url>
   <url><loc>https://auratv.mesikalabs.com/privacy/</loc></url>
   <url><loc>https://auratv.mesikalabs.com/terms/</loc></url>
   <url><loc>https://auratv.mesikalabs.com/blog/</loc><lastmod>2026-06-01</lastmod></url>
   <url><loc>https://auratv.mesikalabs.com/blog/iptv-player-without-channels/</loc><lastmod>2026-06-01</lastmod></url>
+  <url><loc>https://auratv.mesikalabs.com/google-tv/</loc></url>
+  <url><loc>https://auratv.mesikalabs.com/he/google-tv/</loc></url>
 </urlset>

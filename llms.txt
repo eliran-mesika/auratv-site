@@ -1,6 +1,6 @@
 # Aura TV
 
-> Aura TV is an IPTV player for Apple and Android devices, including iPhone, iPad, Apple TV, Android phone/tablet, Android TV, and Google TV, for user-provided M3U playlists, Xtream-compatible credentials, and EPG/XMLTV guide data.
+> Aura TV is an IPTV player for Apple and Android devices, including iPhone, iPad, Android phone/tablet, Android TV, and Google TV, for user-provided M3U playlists, Xtream-compatible credentials, and EPG/XMLTV guide data.
 
 ## Key Pages
 
@@ -23,3 +23,6 @@
 - App support: auratv@mesikalabs.com
 - Privacy: privacy@mesikalabs.com
 - Legal: legal@mesikalabs.com
+
+- [Install on Google TV](https://auratv.mesikalabs.com/google-tv/)
+- [התקנה בעברית](https://auratv.mesikalabs.com/he/google-tv/)
