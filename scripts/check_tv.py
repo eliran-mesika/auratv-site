@@ -21,6 +21,14 @@ for lang, route in routes.items():
         url = urlparse(urljoin(site + route, link))
         if url.hostname == 'auratv.mesikalabs.com':
             assert (root / url.path.lstrip('/')).exists(), url.path
+    assert '/privacy/#phone-setup' in text
+    for label in (('הזנה מהטלפון', 'אישור וייבוא', 'דחייה') if lang == 'he' else ('Use phone', 'Approve and import', 'Decline')):
+        assert label in text
+privacy = (root / 'privacy/index.html').read_text()
+assert 'id="phone-setup"' in privacy and '/privacy/#phone-setup' in (root / 'support/index.html').read_text()
+for term in ('five minutes', 'two minutes', 'IP address', 'hashed access tokens', 'private key', 'camera access'):
+    assert term in privacy
+assert 'Optional camera or QR data' not in privacy
 for name in ('index.html', 'support/index.html'):
     html = (root / name).read_text()
     for target in routes.values():

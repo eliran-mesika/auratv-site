@@ -61,7 +61,7 @@
         <ul>
             <li>Playlist URLs, M3U files, Xtream-compatible IDs, usernames, passwords, server URLs, and guide URLs that you choose to add.</li>
             <li>Source metadata, channel names, logos, categories, favorites, watch history, continue-watching state, recent searches, and preferences used for core app functionality.</li>
-            <li>Optional camera or QR data when you choose setup transfer features.</li>
+            <li>A one-time pairing code and encrypted source details if you choose phone setup on a supported TV build.</li>
             <li>Optional local-network state when you use transfer or playback features that require device connectivity.</li>
         </ul>
 
@@ -79,6 +79,33 @@
             <li>Apple builds may use iCloud / CloudKit for playlist metadata, preferences, favorites, and watch history when enabled on the user's devices.</li>
             <li>Android and Google TV builds use local app storage such as Room and DataStore for player state and entitlement state.</li>
         </ul>
+
+        <h2 id="phone-setup">Optional phone setup for TV</h2>
+        <p>
+            If your TV build offers <strong>Use phone</strong>, you can scan the QR code with your phone’s
+            camera app. The setup page does not need camera access. The code contains a temporary link and
+            the TV’s public key. Keep it private. Check the six digits on both screens before entering any details.
+            You can also enter your source directly on the TV without using the relay.
+        </p>
+        <p>
+            Your browser encrypts the source name and playlist URL or server address, username and password
+            for that TV. The TV keeps the private key. The TV retrieves and decrypts the details, then waits
+            for your approval before importing the source. Decline requests you did not initiate.
+        </p>
+        <p>
+            The Cloudflare relay processes network information such as IP address and request time for delivery
+            and abuse prevention. Its session record holds a random identifier, hashed access tokens, an expiry
+            time, delivery status and the encrypted submission while it waits for the TV.
+            The session lasts up to five minutes. Sending details shortens the remaining window to at most
+            two minutes. The relay removes the encrypted submission from the live session on retrieval.
+            Cancellation or expiry ends access and triggers cleanup. These limits apply to the live session.
+            Infrastructure logs and backups may have separate retention periods.
+        </p>
+        <p>
+            Once you approve, the TV contacts your source provider and stores the imported source on the device.
+            Removing the source in Aura TV does not delete the provider’s own records.
+            Never send a pairing link, code, password or full playlist URL to support.
+        </p>
 
         <h2>Network requests and source security</h2>
         <p>
