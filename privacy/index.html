@@ -96,6 +96,8 @@
             The Cloudflare relay processes network information such as IP address and request time for delivery
             and abuse prevention. Its session record holds a random identifier, hashed access tokens, an expiry
             time, delivery status and the encrypted submission while it waits for the TV.
+            Until the session ends, the relay also keeps a fingerprint of the encrypted submission.
+            Your phone uses it to check delivery after a connection drops without sending your details again.
             The session lasts up to five minutes. Sending details shortens the remaining window to at most
             two minutes. The relay removes the encrypted submission from the live session on retrieval.
             Cancellation or expiry ends access and triggers cleanup. These limits apply to the live session.
