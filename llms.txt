@@ -4,6 +4,8 @@
 
 ## Key Pages
 
+- [Hebrew home](https://auratv.mesikalabs.com/he/)
+
 - [Home](https://auratv.mesikalabs.com/)
 - [Blog](https://auratv.mesikalabs.com/blog/)
 - [IPTV player explainer](https://auratv.mesikalabs.com/blog/iptv-player-without-channels/)

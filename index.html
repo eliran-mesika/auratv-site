@@ -1,41 +1,41 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Aura TV IPTV Player for Apple, Android TV &amp; Google TV</title>
     <meta
-        name="description"
-        content="Aura TV is an IPTV player for Apple and Android devices that opens your own M3U playlists, Xtream-compatible credentials, and EPG/XMLTV guide data. No channels included."
-    >
-    <meta property="og:title" content="Aura TV IPTV Player for Apple, Android TV &amp; Google TV">
+      name="description"
+      content="Aura TV is an IPTV player for Apple and Android devices that opens your own M3U playlists, Xtream-compatible credentials, and EPG/XMLTV guide data. No channels included."
+    />
+    <meta property="og:title" content="Aura TV IPTV Player for Apple, Android TV &amp; Google TV" />
     <meta
-        property="og:description"
-        content="Import your own M3U playlists, Xtream-compatible credentials, and EPG/XMLTV guide data. Aura TV is a player and does not include channels."
-    >
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://auratv.mesikalabs.com/">
-    <meta property="og:image" content="https://auratv.mesikalabs.com/assets/og-image.png">
-    <meta property="og:image:alt" content="Aura TV social share preview">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:image" content="https://auratv.mesikalabs.com/assets/og-image.png">
-    <meta name="theme-color" content="#1464d2">
-    <link rel="canonical" href="https://auratv.mesikalabs.com/">
-    <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="./assets/favicon-16.png">
-    <link rel="apple-touch-icon" sizes="180x180" href="./assets/apple-touch-icon.png">
-    <link rel="manifest" href="./site.webmanifest">
+      property="og:description"
+      content="Import your own M3U playlists, Xtream-compatible credentials, and EPG/XMLTV guide data. Aura TV is a player and does not include channels."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://auratv.mesikalabs.com/" />
+    <meta property="og:image" content="https://auratv.mesikalabs.com/assets/og-image.png" />
+    <meta property="og:image:alt" content="Aura TV social share preview" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://auratv.mesikalabs.com/assets/og-image.png" />
+
+    <link rel="canonical" href="https://auratv.mesikalabs.com/" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
     <script type="application/ld+json">
-    {
+      {
         "@context": "https://schema.org",
         "@type": "WebSite",
         "name": "Aura TV",
         "alternateName": "AuraTV",
         "url": "https://auratv.mesikalabs.com/"
-    }
+      }
     </script>
     <script type="application/ld+json">
-    {
+      {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
         "name": "Aura TV",
@@ -44,1035 +44,356 @@
         "applicationCategory": "EntertainmentApplication",
         "description": "Aura TV is an IPTV player for Apple and Android devices that opens user-provided M3U playlists, Xtream-compatible credentials, and EPG/XMLTV guide data.",
         "featureList": [
-            "M3U playlist import",
-            "Xtream-compatible login",
-            "EPG and XMLTV guide data",
-            "Player-only IPTV playback"
+          "M3U playlist import",
+          "Xtream-compatible login",
+          "EPG and XMLTV guide data",
+          "Player-only IPTV playback"
         ],
         "publisher": {
-            "@type": "Organization",
-            "name": "MesikaLabs",
-            "url": "https://mesikalabs.com/"
+          "@type": "Organization",
+          "name": "MesikaLabs",
+          "url": "https://mesikalabs.com/"
         }
-    }
+      }
     </script>
-    <style>
-        :root {
-            --bg: #f6f4ef;
-            --surface: rgba(255, 252, 247, 0.88);
-            --surface-strong: #fffdfa;
-            --ink: #17202b;
-            --muted: #5f6b7a;
-            --muted-soft: #7c8898;
-            --line: rgba(23, 32, 43, 0.10);
-            --accent: #1464d2;
-            --accent-deep: #0f4aa1;
-            --accent-soft: #dbe9ff;
-            --gold: #c8802f;
-            --gold-soft: #fff0dd;
-            --success: #1a7f5a;
-            --shadow-xl: 0 34px 90px rgba(23, 32, 43, 0.14);
-            --shadow-md: 0 18px 44px rgba(23, 32, 43, 0.10);
-            --radius-xl: 34px;
-            --radius-lg: 24px;
-            --radius-md: 18px;
-            --content: 1180px;
-        }
-
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
-
-        html {
-            scroll-behavior: smooth;
-            overflow-x: hidden;
-        }
-
-        body {
-            font-family: "Avenir Next", "Segoe UI", sans-serif;
-            color: var(--ink);
-            background:
-                radial-gradient(circle at top left, rgba(20, 100, 210, 0.10), transparent 35%),
-                radial-gradient(circle at top right, rgba(200, 128, 47, 0.12), transparent 28%),
-                linear-gradient(180deg, #fffdfa 0%, var(--bg) 46%, #ffffff 100%);
-            -webkit-font-smoothing: antialiased;
-            text-rendering: optimizeLegibility;
-            overflow-x: hidden;
-        }
-
-        img {
-            display: block;
-            max-width: 100%;
-        }
-
-        a {
-            color: inherit;
-            text-decoration: none;
-        }
-
-        .shell {
-            width: min(100% - 32px, var(--content));
-            margin: 0 auto;
-        }
-
-        .topbar {
-            position: sticky;
-            top: 0;
-            z-index: 20;
-            backdrop-filter: blur(18px);
-            background: rgba(246, 244, 239, 0.78);
-            border-bottom: 1px solid rgba(23, 32, 43, 0.06);
-        }
-
-        .topbar-inner {
-            width: min(100% - 32px, var(--content));
-            margin: 0 auto;
-            padding: 16px 0;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            gap: 16px;
-        }
-
-        .brand {
-            display: flex;
-            align-items: center;
-            gap: 14px;
-        }
-
-        .brand-icon {
-            width: 64px;
-            height: 64px;
-            border-radius: 18px;
-            display: block;
-            box-shadow: 0 18px 34px rgba(20, 100, 210, 0.18);
-        }
-
-        .brand-copy {
-            min-width: 0;
-        }
-
-        .brand-name {
-            font-size: 1rem;
-            font-weight: 700;
-            letter-spacing: 0;
-        }
-
-        .brand-subtitle {
-            color: var(--muted);
-            font-size: 0.88rem;
-            margin-top: 2px;
-        }
-
-        .top-actions {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: flex-end;
-            gap: 10px;
-        }
-
-        .button {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            gap: 10px;
-            border-radius: 8px;
-            padding: 12px 16px;
-            font-size: 0.94rem;
-            font-weight: 600;
-            transition: transform 0.2s ease, box-shadow 0.2s ease;
-        }
-
-        .button:hover {
-            transform: translateY(-1px);
-        }
-
-        .button-primary {
-            color: #ffffff;
-            background: linear-gradient(135deg, var(--accent), #2e7be4);
-            box-shadow: 0 16px 30px rgba(20, 100, 210, 0.22);
-        }
-
-        .button-secondary {
-            background: rgba(255, 255, 255, 0.78);
-            border: 1px solid rgba(23, 32, 43, 0.10);
-        }
-
-        .launch-note {
-            align-self: center;
-            color: var(--muted-soft);
-            font-size: 0.9rem;
-            line-height: 1.5;
-        }
-
-        .hero {
-            padding: 52px 0 28px;
-        }
-
-        .hero-grid {
-            display: grid;
-            grid-template-columns: minmax(0, 1.05fr) minmax(320px, 0.95fr);
-            gap: 36px;
-            align-items: start;
-        }
-
-        .hero-grid > * {
-            min-width: 0;
-        }
-
-        .eyebrow {
-            display: inline-flex;
-            gap: 10px;
-            align-items: center;
-            padding: 10px 15px;
-            border-radius: 999px;
-            background: rgba(255, 255, 255, 0.82);
-            border: 1px solid rgba(23, 32, 43, 0.10);
-            color: var(--muted);
-            font-size: 0.86rem;
-            font-weight: 700;
-            letter-spacing: 0.04em;
-            text-transform: uppercase;
-        }
-
-        .eyebrow-dot {
-            width: 10px;
-            height: 10px;
-            border-radius: 50%;
-            background: linear-gradient(135deg, var(--accent), var(--gold));
-        }
-
-        h1 {
-            margin-top: 22px;
-            font-family: "Iowan Old Style", "Palatino Linotype", serif;
-            font-size: 5rem;
-            line-height: 0.94;
-            letter-spacing: 0;
-            max-width: 12ch;
-            overflow-wrap: break-word;
-        }
-
-        .hero-lead {
-            margin-top: 18px;
-            max-width: 60ch;
-            color: var(--muted);
-            font-size: 1.12rem;
-            line-height: 1.75;
-            overflow-wrap: anywhere;
-        }
-
-        .hero-note {
-            margin-top: 16px;
-            color: var(--muted-soft);
-            font-size: 0.95rem;
-            line-height: 1.65;
-            overflow-wrap: break-word;
-        }
-
-        .hero-actions {
-            margin-top: 28px;
-            display: flex;
-            flex-wrap: wrap;
-            gap: 12px;
-        }
-
-        .badges {
-            margin-top: 24px;
-            display: flex;
-            flex-wrap: wrap;
-            gap: 12px;
-        }
-
-        .badge {
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            max-width: 100%;
-            padding: 10px 14px;
-            border-radius: 999px;
-            background: rgba(255, 255, 255, 0.82);
-            border: 1px solid rgba(23, 32, 43, 0.08);
-            font-size: 0.92rem;
-            font-weight: 600;
-            white-space: normal;
-        }
-
-        .hero-product {
-            position: relative;
-            min-height: 620px;
-            isolation: isolate;
-        }
-
-        .hero-product::before {
-            content: "";
-            position: absolute;
-            inset: 42px 20px 24px;
-            z-index: -1;
-            border-radius: 34px;
-            background: linear-gradient(135deg, rgba(20, 100, 210, 0.18), rgba(200, 128, 47, 0.14));
-            filter: blur(18px);
-        }
-
-        .hero-phone {
-            position: absolute;
-            overflow: hidden;
-            border: 1px solid rgba(23, 32, 43, 0.14);
-            border-radius: 24px;
-            background: #0b1020;
-            box-shadow: 0 28px 70px rgba(23, 32, 43, 0.22);
-        }
-
-        .hero-phone img {
-            width: 100%;
-            height: 100%;
-            object-fit: contain;
-            object-position: top center;
-        }
-
-        .hero-phone-main {
-            inset: 0 88px 0 auto;
-            width: 300px;
-            z-index: 3;
-        }
-
-        .hero-phone-import {
-            top: 86px;
-            left: 0;
-            width: 235px;
-            height: 510px;
-            transform: rotate(-8deg);
-            z-index: 2;
-        }
-
-        .hero-phone-library {
-            top: 84px;
-            right: 0;
-            width: 226px;
-            height: 492px;
-            transform: rotate(7deg);
-            z-index: 1;
-        }
-
-        .hero-proof {
-            position: absolute;
-            right: 28px;
-            bottom: 34px;
-            z-index: 4;
-            width: min(320px, calc(100% - 56px));
-            padding: 16px;
-            border: 1px solid rgba(255, 255, 255, 0.62);
-            border-radius: 22px;
-            background: rgba(255, 255, 255, 0.9);
-            box-shadow: 0 22px 50px rgba(23, 32, 43, 0.16);
-            backdrop-filter: blur(16px);
-        }
-
-        .hero-proof strong,
-        .hero-proof span {
-            display: block;
-        }
-
-        .hero-proof span {
-            margin-top: 6px;
-            color: var(--muted);
-            line-height: 1.5;
-        }
-
-        .release-card,
-        .card,
-        .faq-card,
-        .policy-card {
-            background: var(--surface);
-            border: 1px solid rgba(23, 32, 43, 0.10);
-            border-radius: var(--radius-xl);
-            box-shadow: var(--shadow-xl);
-        }
-
-        .release-card {
-            padding: 28px;
-            position: relative;
-            overflow: hidden;
-        }
-
-        .release-card::before {
-            content: "";
-            position: absolute;
-            inset: auto auto -80px -80px;
-            width: 220px;
-            height: 220px;
-            border-radius: 50%;
-            background: radial-gradient(circle, rgba(20, 100, 210, 0.18), transparent 70%);
-        }
-
-        .release-label {
-            color: var(--gold);
-            font-size: 0.86rem;
-            font-weight: 800;
-            letter-spacing: 0.09em;
-            text-transform: uppercase;
-        }
-
-        .release-title {
-            margin-top: 18px;
-            font-family: "Iowan Old Style", "Palatino Linotype", serif;
-            font-size: 3.2rem;
-            line-height: 0.95;
-            letter-spacing: 0;
-        }
-
-        .release-copy {
-            margin-top: 14px;
-            color: var(--muted);
-            line-height: 1.7;
-        }
-
-        .release-list {
-            margin-top: 18px;
-            display: grid;
-            gap: 12px;
-        }
-
-        .release-list div {
-            padding: 14px 16px;
-            background: rgba(255, 255, 255, 0.78);
-            border: 1px solid rgba(23, 32, 43, 0.07);
-            border-radius: 18px;
-            color: var(--ink);
-            font-size: 0.95rem;
-            line-height: 1.55;
-        }
-
-        .section {
-            padding: 40px 0;
-        }
-
-        .section:not(:first-child) {
-            content-visibility: auto;
-            contain-intrinsic-size: auto 620px;
-        }
-
-        .section-heading {
-            display: block;
-            margin-bottom: 26px;
-        }
-
-        .section-heading h2 {
-            font-family: "Iowan Old Style", "Palatino Linotype", serif;
-            font-size: 3rem;
-            letter-spacing: 0;
-        }
-
-        .section-heading p {
-            margin-top: 12px;
-            color: var(--muted);
-            max-width: 62ch;
-            line-height: 1.7;
-        }
-
-        .cards {
-            display: grid;
-            grid-template-columns: repeat(2, minmax(0, 1fr));
-            gap: 20px;
-        }
-
-        .card {
-            padding: 22px;
-            box-shadow: var(--shadow-md);
-        }
-
-        .card h3 {
-            margin-top: 12px;
-            margin-bottom: 10px;
-            font-size: 1.08rem;
-            letter-spacing: 0;
-        }
-
-        .card p,
-        .faq-card p,
-        .policy-card p,
-        .summary-panel p,
-        .summary-panel li {
-            color: var(--muted);
-            line-height: 1.7;
-        }
-
-        .card-icon {
-            width: 42px;
-            height: 42px;
-            border-radius: 14px;
-            background: var(--accent-soft);
-            color: var(--accent);
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            font-weight: 800;
-        }
-
-        .shot-grid {
-            display: grid;
-            grid-template-columns: repeat(3, minmax(0, 1fr));
-            gap: 16px;
-        }
-
-        .shot {
-            display: flex;
-            flex-direction: column;
-            background: linear-gradient(180deg, rgba(255, 255, 255, 0.90), rgba(248, 244, 238, 0.84));
-            border: 1px solid rgba(23, 32, 43, 0.08);
-            border-radius: 8px;
-            padding: 16px;
-            box-shadow: var(--shadow-md);
-        }
-
-        .shot-media {
-            display: flex;
-            height: 610px;
-            min-height: 0;
-            align-items: center;
-            justify-content: center;
-            padding: 14px;
-            border-radius: 8px;
-            background:
-                radial-gradient(circle at top, rgba(20, 100, 210, 0.12), transparent 42%),
-                linear-gradient(180deg, rgba(7, 12, 26, 0.98), rgba(11, 16, 31, 0.92));
-        }
-
-        .shot img {
-            border-radius: 18px;
-            width: min(100%, 196px);
-            height: auto;
-            max-height: 100%;
-            object-fit: contain;
-            margin: 0 auto;
-            box-shadow: 0 22px 44px rgba(0, 0, 0, 0.34);
-        }
-
-        .shot-title {
-            margin-top: 16px;
-            font-size: 1.06rem;
-            font-weight: 700;
-            letter-spacing: 0;
-        }
-
-        .shot-copy {
-            margin-top: 6px;
-            color: var(--muted);
-            font-size: 0.9rem;
-            line-height: 1.65;
-        }
-
-        .shot-label {
-            display: inline-flex;
-            align-items: center;
-            margin-top: 14px;
-            padding: 7px 11px;
-            border-radius: 999px;
-            background: rgba(20, 100, 210, 0.08);
-            color: var(--accent);
-            font-size: 0.76rem;
-            font-weight: 700;
-            letter-spacing: 0.04em;
-            text-transform: uppercase;
-        }
-
-        #screenshots {
-            padding-bottom: 68px;
-        }
-
-        #faq {
-            padding-top: 34px;
-        }
-
-        .faq-grid,
-        .policy-grid {
-            display: grid;
-            grid-template-columns: repeat(2, minmax(0, 1fr));
-            gap: 18px;
-        }
-
-        .faq-card,
-        .policy-card {
-            padding: 22px;
-            box-shadow: var(--shadow-md);
-        }
-
-        .faq-card h3,
-        .policy-card h3 {
-            margin-bottom: 10px;
-            letter-spacing: 0;
-        }
-
-        .summary-panel {
-            margin-top: 20px;
-            padding: 24px;
-            border-radius: var(--radius-xl);
-            background: linear-gradient(140deg, rgba(20, 100, 210, 0.08), rgba(200, 128, 47, 0.10));
-            border: 1px solid rgba(20, 100, 210, 0.10);
-        }
-
-        .summary-panel h3 {
-            margin-bottom: 10px;
-            font-size: 1.2rem;
-            letter-spacing: 0;
-        }
-
-        .summary-panel ul {
-            margin-top: 12px;
-            padding-left: 18px;
-        }
-
-        footer {
-            padding: 30px 0 54px;
-        }
-
-        .footer-card {
-            padding: 22px 24px;
-            border-radius: var(--radius-xl);
-            background: var(--surface);
-            border: 1px solid rgba(23, 32, 43, 0.10);
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: space-between;
-            gap: 18px;
-        }
-
-        .footer-links {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 14px;
-            color: var(--muted);
-        }
-
-        .resource-panel {
-            display: grid;
-            grid-template-columns: 0.82fr 1.18fr;
-            gap: 20px;
-            align-items: stretch;
-            padding: 24px;
-            border-radius: var(--radius-xl);
-            background: var(--surface);
-            border: 1px solid rgba(23, 32, 43, 0.10);
-            box-shadow: var(--shadow-xl);
-        }
-
-        .resource-list {
-            display: grid;
-            gap: 12px;
-        }
-
-        .resource-card {
-            display: grid;
-            gap: 8px;
-            padding: 18px;
-            border: 1px solid rgba(23, 32, 43, 0.10);
-            border-radius: var(--radius-md);
-            background: rgba(255, 255, 255, 0.76);
-        }
-
-        .resource-card:hover {
-            border-color: rgba(20, 100, 210, 0.28);
-            text-decoration: none;
-        }
-
-        .resource-card span {
-            color: var(--accent);
-            font-size: 0.78rem;
-            font-weight: 800;
-            letter-spacing: 0.05em;
-            text-transform: uppercase;
-        }
-
-        .resource-card strong {
-            font-size: 1.08rem;
-        }
-
-        .resource-card p {
-            color: var(--muted);
-            line-height: 1.65;
-        }
-
-        @media (max-width: 1040px) {
-            .shot-grid {
-                grid-template-columns: repeat(2, minmax(0, 1fr));
-            }
-        }
-
-        @media (max-width: 860px) {
-            .hero-grid,
-            .resource-panel,
-            .faq-grid,
-            .policy-grid {
-                grid-template-columns: 1fr;
-            }
-
-            .hero-product {
-                min-height: 540px;
-            }
-
-            .hero-phone-main {
-                right: 50%;
-                width: 260px;
-                transform: translateX(50%);
-            }
-
-            .hero-phone-import,
-            .hero-phone-library {
-                width: 190px;
-                height: 414px;
-            }
-
-            .section-heading {
-                display: block;
-            }
-
-            .section-heading p {
-                margin-top: 12px;
-            }
-
-            .cards,
-            .shot-grid,
-            .faq-grid,
-            .policy-grid {
-                grid-template-columns: 1fr;
-            }
-        }
-
-        @media (max-width: 640px) {
-            .topbar-inner,
-            .shell {
-                width: calc(100vw - 22px);
-                max-width: calc(100vw - 22px);
-            }
-
-            .topbar-inner {
-                align-items: flex-start;
-                flex-direction: column;
-            }
-
-            .top-actions {
-                display: flex;
-                width: 100%;
-                flex-wrap: wrap;
-                justify-content: flex-start;
-                gap: 10px;
-            }
-
-            .top-actions .button {
-                min-width: 0;
-                padding-inline: 12px;
-            }
-
-            .launch-note {
-                width: 100%;
-            }
-
-            h1 {
-                max-width: 9ch;
-                font-size: 2.75rem;
-                line-height: 1.02;
-            }
-
-            .section-heading h2 {
-                font-size: 2.25rem;
-            }
-
-            .badges {
-                display: grid;
-                grid-template-columns: 1fr;
-            }
-
-            .hero-grid,
-            .hero-lead,
-            .hero-note {
-                max-width: calc(100vw - 22px);
-            }
-
-            .hero-grid > *,
-            .hero-lead,
-            .hero-note {
-                width: calc(100vw - 22px);
-            }
-
-            .hero-lead,
-            .hero-note {
-                width: min(32ch, calc(100vw - 22px));
-            }
-
-            .hero-lead {
-                font-size: 1rem;
-                line-height: 1.65;
-            }
-
-            .hero-product {
-                min-height: 470px;
-            }
-
-            .hero-phone-main {
-                width: 218px;
-            }
-
-            .hero-phone-import,
-            .hero-phone-library {
-                top: 100px;
-                width: 146px;
-                height: 318px;
-                border-radius: 22px;
-                transform: none;
-            }
-
-            .hero-phone-import {
-                left: 0;
-            }
-
-            .hero-phone-library {
-                right: 0;
-            }
-
-            .shot-media {
-                height: 430px;
-            }
-
-            .shot img {
-                width: min(100%, 166px);
-            }
-        }
-    </style>
-</head>
-<body>
-    <header class="topbar">
-        <div class="topbar-inner">
-            <div class="brand">
-                <img class="brand-icon" src="./assets/app-icon.png" alt="Aura TV app icon" width="1024" height="1024" fetchpriority="high">
-                <div class="brand-copy">
-                    <div class="brand-name">Aura TV</div>
-                    <div class="brand-subtitle">IPTV player for playlists you add yourself</div>
-                </div>
-            </div>
-            <div class="top-actions">
-                <a class="button button-secondary" href="#screenshots">Screenshots</a>
-                <a class="button button-secondary" href="./blog/">Blog</a>
-                <a class="button button-primary" href="./support/">Support</a>
-                <span class="launch-note">Player-only app. No channels or media included.</span>
-            </div>
-        </div>
+    <link rel="alternate" hreflang="en" href="https://auratv.mesikalabs.com/" />
+    <link rel="alternate" hreflang="he" href="https://auratv.mesikalabs.com/he/" />
+    <link rel="alternate" hreflang="x-default" href="https://auratv.mesikalabs.com/" />
+    <link rel="stylesheet" href="/assets/showroom/app.css" />
+    <script defer src="/assets/showroom/showcase.js"></script>
+  </head>
+  <body class="auratv" id="top">
+    <a class="skip" href="#content">Skip to content</a>
+    <header class="bound">
+      <a href="https://mesikalabs.com/" class="brand" dir="ltr"
+        ><svg viewBox="0 0 160 100" aria-hidden="true">
+          <path fill="currentColor" d="M0 43 47 3a3 3 0 0 1 4 0v58L3 99a2 2 0 0 1-3-2Z" />
+          <path fill="var(--ink)" d="m49 2 63 37v58a3 3 0 0 1-3 0L49 61Z" />
+          <path fill="currentColor" d="m111 39 46-37a2 2 0 0 1 3 2v57l-49 37Z" /></svg
+        >MesikaLabs</a
+      >
+      <nav aria-label="Main">
+        <a class="wide" href="#screenshots">Screens</a><a class="" href="/blog/">Blog</a
+        ><a class="" href="/support/">Support</a><a class="locale" hreflang="he" lang="he" href="/he/">עברית</a>
+      </nav>
     </header>
-
-    <main class="shell">
-        <section class="hero">
-            <div class="hero-grid">
-                <div>
-                    <div class="eyebrow">
-                        <span class="eyebrow-dot"></span>
-                        User-provided playlists only
-                    </div>
-                    <h1>IPTV player for your own M3U playlists.</h1>
-                    <p class="hero-lead">
-                        Aura TV helps organize the M3U playlists, Xtream-compatible credentials, and EPG/XMLTV guide data you already use on iPhone, iPad,
-                        Android phone/tablet, Android TV, and Google TV. Import your source and keep the player focused on your setup.
-                    </p>
-                    <p class="hero-note">
-                        Aura TV does not include channels, playlists, media catalogs, broadcaster accounts, sports packages, movies, or content access.
-                        Users are responsible for the sources, guide feeds, artwork, and media they choose to add.
-                    </p>
-                    <div class="hero-actions">
-                        <a class="button button-primary" href="https://apps.apple.com/app/id6762010608" aria-label="Download Aura TV on the App Store for iPhone and iPad">Download on the App Store</a>
-                        <a class="button button-secondary" href="https://play.google.com/store/apps/details?id=com.aura.tv" aria-label="Get Aura TV on Google Play">Get it on Google Play</a>
-                    </div>
-                    <p class="hero-note"><a href="/google-tv/">Install Aura TV on Google TV</a> · <a href="/he/google-tv/" lang="he" dir="rtl">התקנה ב־Google TV</a></p>
-                    <div class="badges">
-                        <div class="badge">M3U playlists</div>
-                        <div class="badge">Xtream-compatible login</div>
-                        <div class="badge">EPG / XMLTV</div>
-                        <div class="badge">Apple + Android devices</div>
-                    </div>
-                </div>
-
-                <aside class="hero-product" aria-label="Aura TV app screenshots">
-                    <div class="hero-phone hero-phone-import">
-                        <img src="./assets/screenshots/iphone-6_9/02_add_source.png" alt="Aura TV add source screen for M3U and Xtream-compatible playlists" width="420" height="912" loading="eager">
-                    </div>
-                    <div class="hero-phone hero-phone-main">
-                        <img src="./assets/screenshots/iphone-6_9/03_live.png" alt="Aura TV live guide screen with user-provided channels" width="420" height="912" fetchpriority="high">
-                    </div>
-                    <div class="hero-phone hero-phone-library">
-                        <img src="./assets/screenshots/iphone-6_9/04_movies.png" alt="Aura TV movies library screen for user-provided sources" width="420" height="912" loading="eager">
-                    </div>
-                    <div class="hero-proof">
-                        <strong>Important, because apparently this needs saying:</strong>
-                        <span>Aura TV is the player. Your playlist is the content source.</span>
-                    </div>
-                </aside>
-            </div>
-        </section>
-
-        <section class="section" id="faq">
-            <div class="section-heading">
-                <div>
-                    <h2>M3U, Xtream, and EPG player tools</h2>
-                </div>
-                    <p>
-                        Aura TV focuses on organization, playback, support, and platform commerce restore paths for sources you already control.
-                    It is designed as a player, not as a broadcaster or catalog service.
-                </p>
-            </div>
-            <div class="cards">
-                <article class="card">
-                    <div class="card-icon">01</div>
-                    <h3>Import your own source</h3>
-                    <p>Add an M3U playlist URL, an M3U file, or Xtream-compatible credentials from a source you are authorized to use.</p>
-                </article>
-                <article class="card">
-                    <div class="card-icon">02</div>
-                    <h3>Read guide data when available</h3>
-                    <p>When your playlist includes EPG or XMLTV data, Aura TV surfaces now playing, upcoming schedule context, and library browsing tools.</p>
-                </article>
-                <article class="card">
-                    <div class="card-icon">03</div>
-                    <h3>Keep everything consistent</h3>
-                    <p>Favorites, watch history, and preferences are stored on device, with platform sync where the shipping platform supports it.</p>
-                </article>
-	                <article class="card">
-	                    <div class="card-icon">04</div>
-	                    <h3>Support and billing stay reachable</h3>
-	                    <p>Settings keeps report-a-problem, request-support, restore, terms, and privacy paths available across supported platforms.</p>
-	                </article>
-            </div>
-        </section>
-
-        <section class="section" id="screenshots">
-            <div class="section-heading">
-                <div>
-                    <h2>Inside the app</h2>
-                </div>
-                <p>
-                    Actual app UI for importing your source, browsing a live guide, and managing player settings. No catalog theater, no mysterious content promises.
-                </p>
-            </div>
-            <div class="shot-grid">
-                <article class="shot">
-                    <div class="shot-media">
-	                        <img src="./assets/raw-02.png" alt="Aura TV M3U playlist and Xtream-compatible source import screen" width="1320" height="2868" loading="lazy">
-                    </div>
-                    <div class="shot-label">Import</div>
-                    <div class="shot-title">Bring in your own source</div>
-                    <div class="shot-copy">Add an M3U playlist URL, a local M3U file, or Xtream-compatible credentials from a source you control.</div>
-                </article>
-                <article class="shot">
-                    <div class="shot-media">
-	                        <img src="./assets/raw-03.png" alt="Aura TV IPTV live guide screen with user-provided channels and EPG data" width="1320" height="2868" loading="lazy">
-                    </div>
-                    <div class="shot-label">Live TV</div>
-                    <div class="shot-title">Browse live channels with guide context</div>
-                    <div class="shot-copy">See categories, channel rows, now-playing state, and schedule context when EPG or XMLTV data is available.</div>
-                </article>
-                <article class="shot">
-                    <div class="shot-media">
-	                        <img src="./assets/raw-06.png" alt="Aura TV IPTV player settings screen for playlists, sync, and support" width="1320" height="2868" loading="lazy">
-                    </div>
-                    <div class="shot-label">Settings</div>
-                    <div class="shot-title">Control sync and playback</div>
-                    <div class="shot-copy">Manage playlists, language, support and privacy links, purchase restore, and device preferences in one place.</div>
-                </article>
-            </div>
-        </section>
-
-        <section class="section">
-            <div class="section-heading">
-                <div>
-                    <h2>FAQ</h2>
-                </div>
-                <p>
-                    The same answers here are reflected in the App Store copy and review notes so the public story stays consistent.
-                </p>
-            </div>
-            <div class="faq-grid">
-                <article class="faq-card">
-                    <h3>Does Aura TV include channels or TV packages?</h3>
-                    <p>No. Aura TV is a player. It only opens playlists, credentials, and guide data that the user adds from sources they control.</p>
-                </article>
-                <article class="faq-card">
-                    <h3>Which formats are supported?</h3>
-                    <p>M3U playlist URLs, M3U files, Xtream-compatible credentials, and guide data such as XMLTV or EPG when the source provides it.</p>
-                </article>
-	                <article class="faq-card">
-	                    <h3>Does Aura TV sell or unlock content?</h3>
-	                    <p>No. Aura TV opens sources the user adds. It does not sell, unlock, or bundle channels, playlists, catalogs, sports, movies, or broadcaster accounts.</p>
-	                </article>
-                <article class="faq-card">
-                    <h3>How are setup details stored?</h3>
-                    <p>Sensitive setup details use secure local on-device storage where the platform provides it. Other library data is stored locally and may use platform sync where available.</p>
-                </article>
-            </div>
-        </section>
-
-        <section class="section">
-            <div class="resource-panel">
-                <div class="section-heading" style="margin-bottom: 0;">
-                    <div>
-                        <h2>Setup notes without the suspicious promises</h2>
-                    </div>
-                    <p>
-                        Blog and support pages explain the important bits: playlists, credentials, guide data, platform billing, restore, and the fact that a player is not a channel provider.
-                    </p>
-                </div>
-                <div class="resource-list">
-                    <a class="resource-card" href="./blog/iptv-player-without-channels/">
-                        <span>Latest blog</span>
-                        <strong>An IPTV Player Is Not a Secret Channel Machine</strong>
-                        <p>A short field guide to playlists, credentials, EPG files, and not confusing a player with a provider.</p>
-                    </a>
-                    <a class="resource-card" href="./blog/">
-                        <span>Blog index</span>
-                        <strong>IPTV player setup notes for M3U, Xtream, and EPG</strong>
-                        <p>Crawlable setup guidance for user-provided sources and player-only Aura TV behavior.</p>
-                    </a>
-                    <a class="resource-card" href="./support/">
-                        <span>Support</span>
-                        <strong>Import, playback, sync, and restore</strong>
-                        <p>Support guidance for source imports, EPG, playback, platform storage, and Apple or Google-managed billing.</p>
-                    </a>
-                </div>
-            </div>
-        </section>
-
-        <section class="section">
-            <div class="section-heading">
-                <div>
-                    <h2>Policies and support</h2>
-                </div>
-                <p>Use the links below for support, privacy, and terms. These are the public URLs intended for app store review surfaces.</p>
-            </div>
-            <div class="policy-grid">
-                <article class="policy-card">
-                    <h3>Support</h3>
-                    <p>Questions, troubleshooting, App Review follow-up, and policy requests for Aura TV by Eliran Mesika can be sent to <a href="mailto:auratv@mesikalabs.com">auratv@mesikalabs.com</a>.</p>
-                    <p><a href="./support/">Open the support page</a></p>
-                </article>
-                <article class="policy-card">
-                    <h3>Privacy and terms</h3>
-                    <p>Read how Aura TV handles playlist data, platform storage, network requests, billing, and user responsibility.</p>
-                    <p><a href="./privacy/">Privacy Policy</a> · <a href="./terms/">Terms of Use</a></p>
-                </article>
-            </div>
-        </section>
-    </main>
-
-    <footer class="shell">
-        <div class="footer-card">
-            <div>
-                <strong>Aura TV</strong>
-                <div style="margin-top: 6px; color: var(--muted);">IPTV player for user-provided playlists and guide data</div>
-            </div>
-            <div class="footer-links">
-                <a href="./blog/">Blog</a>
-                <a href="./support/">Support</a>
-                <a href="./privacy/">Privacy</a>
-                <a href="./terms/">Terms</a>
-                <a href="mailto:auratv@mesikalabs.com">auratv@mesikalabs.com</a>
-            </div>
+    <main id="content">
+      <div class="hero bound">
+        <div class="intro">
+          <p class="product">
+            <img src="/assets/showroom/icon.webp" alt="" width="48" height="48" /><bdi>Aura TV</bdi>
+          </p>
+          <h1 id="hero-title">Your playlist. <span>Your screen.</span></h1>
+          <p class="lead">
+            Open an M3U playlist or sign in with Xtream. Aura TV plays the sources you add. Channels and content
+            aren’t included.
+          </p>
         </div>
+        <section class="showcase" aria-label="App screens">
+          <figure class="feature" data-name="Connect a playlist">
+            <div class="art" dir="ltr">
+              <img
+                class="phone"
+                src="/assets/showroom/tv1.avif"
+                width="420"
+                height="912"
+                alt="Connect a playlist"
+                fetchpriority="high"
+              /><img
+                class="tablet"
+                src="/assets/showroom/pad1.avif"
+                width="520"
+                height="693"
+                alt=""
+                fetchpriority="high"
+              />
+            </div>
+            <figcaption>Connect a playlist</figcaption>
+          </figure>
+          <template
+            ><figure class="feature" data-name="Add your source">
+              <div class="art" dir="ltr">
+                <img
+                  class="phone"
+                  src="/assets/showroom/tv2.avif"
+                  width="420"
+                  height="912"
+                  alt="Add your source"
+                  loading="lazy"
+                  decoding="async"
+                /><img
+                  class="tablet"
+                  src="/assets/showroom/pad2.avif"
+                  width="520"
+                  height="693"
+                  alt=""
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <figcaption>Add your source</figcaption>
+            </figure></template
+          ><template
+            ><figure class="feature" data-name="Live TV & guide">
+              <div class="art" dir="ltr">
+                <img
+                  class="phone"
+                  src="/assets/showroom/tv3.avif"
+                  width="420"
+                  height="912"
+                  alt="Live TV & guide"
+                  loading="lazy"
+                  decoding="async"
+                /><img
+                  class="tablet"
+                  src="/assets/showroom/pad3.avif"
+                  width="520"
+                  height="693"
+                  alt=""
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <figcaption>Live TV & guide</figcaption>
+            </figure></template
+          ><template
+            ><figure class="feature" data-name="Movies">
+              <div class="art" dir="ltr">
+                <img
+                  class="phone"
+                  src="/assets/showroom/tv4.avif"
+                  width="420"
+                  height="912"
+                  alt="Movies"
+                  loading="lazy"
+                  decoding="async"
+                /><img
+                  class="tablet"
+                  src="/assets/showroom/pad4.avif"
+                  width="520"
+                  height="693"
+                  alt=""
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <figcaption>Movies</figcaption>
+            </figure></template
+          ><template
+            ><figure class="feature" data-name="Series">
+              <div class="art" dir="ltr">
+                <img
+                  class="phone"
+                  src="/assets/showroom/tv5.avif"
+                  width="420"
+                  height="912"
+                  alt="Series"
+                  loading="lazy"
+                  decoding="async"
+                /><img
+                  class="tablet"
+                  src="/assets/showroom/pad5.avif"
+                  width="520"
+                  height="693"
+                  alt=""
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <figcaption>Series</figcaption>
+            </figure></template
+          ><template
+            ><figure class="feature" data-name="Playlist settings">
+              <div class="art" dir="ltr">
+                <img
+                  class="phone"
+                  src="/assets/showroom/tv6.avif"
+                  width="420"
+                  height="912"
+                  alt="Playlist settings"
+                  loading="lazy"
+                  decoding="async"
+                /><img
+                  class="tablet"
+                  src="/assets/showroom/pad6.avif"
+                  width="520"
+                  height="693"
+                  alt=""
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <figcaption>Playlist settings</figcaption>
+            </figure></template
+          >
+          <div class="selector" hidden>
+            <button data-step="-1" type="button" aria-label="Previous screen">
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.2"
+                aria-hidden="true"
+              >
+                <path d="M9 5l7 7-7 7" />
+              </svg></button
+            ><span class="positions" aria-hidden="true"
+              ><i class="selected"></i><i></i><i></i><i></i><i></i><i></i></span
+            ><button data-step="1" type="button" aria-label="Next screen">
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.2"
+                aria-hidden="true"
+              >
+                <path d="M9 5l7 7-7 7" />
+              </svg></button
+            ><span class="sr" role="status" aria-atomic="true"></span>
+          </div>
+        </section>
+        <div class="convert">
+          <p class="platform">iPhone, iPad, Android, Android TV & Google TV</p>
+          <div class="actions">
+            <a class="cta" href="https://apps.apple.com/app/id6762010608"><span dir="ltr">App Store ↗</span></a
+            ><a class="cta play" href="https://play.google.com/store/apps/details?id=com.aura.tv"
+              ><span dir="ltr">Google Play ↗</span></a
+            >
+          </div>
+          <a class="guide" href="/google-tv/">Install on Google TV</a>
+          <a class="guide" lang="he" dir="rtl" href="/he/google-tv/">מדריך בעברית</a>
+        </div>
+      </div>
+      <section class="proof" id="screenshots">
+        <div class="bound">
+          <div class="heading">
+            <h2 id="screens-title">From playlist to playback</h2>
+            <p>
+              Sample content in these screens illustrates the player. Your provider determines what appears in your
+              library.
+            </p>
+          </div>
+          <div class="gallery">
+            <div>
+              <a href="/assets/screenshots/iphone-6_9/01_onboarding.png"
+                ><img
+                  class=""
+                  src="/assets/showroom/tv1.avif"
+                  width="420"
+                  height="912"
+                  alt="Connect a playlist · iPhone"
+                  loading="lazy"
+                  decoding="async"
+                /><span>Connect a playlist ↗</span></a
+              ><a class="pad" href="/assets/screenshots/ipad-13/01_onboarding.png">iPad</a>
+            </div>
+            <div>
+              <a href="/assets/screenshots/iphone-6_9/02_add_source.png"
+                ><img
+                  class=""
+                  src="/assets/showroom/tv2.avif"
+                  width="420"
+                  height="912"
+                  alt="Add your source · iPhone"
+                  loading="lazy"
+                  decoding="async"
+                /><span>Add your source ↗</span></a
+              ><a class="pad" href="/assets/screenshots/ipad-13/02_add_source.png">iPad</a>
+            </div>
+            <div>
+              <a href="/assets/screenshots/iphone-6_9/03_live.png"
+                ><img
+                  class=""
+                  src="/assets/showroom/tv3.avif"
+                  width="420"
+                  height="912"
+                  alt="Live TV & guide · iPhone"
+                  loading="lazy"
+                  decoding="async"
+                /><span>Live TV & guide ↗</span></a
+              ><a class="pad" href="/assets/screenshots/ipad-13/03_live.png">iPad</a>
+            </div>
+            <div>
+              <a href="/assets/screenshots/iphone-6_9/04_movies.png"
+                ><img
+                  class=""
+                  src="/assets/showroom/tv4.avif"
+                  width="420"
+                  height="912"
+                  alt="Movies · iPhone"
+                  loading="lazy"
+                  decoding="async"
+                /><span>Movies ↗</span></a
+              ><a class="pad" href="/assets/screenshots/ipad-13/04_movies.png">iPad</a>
+            </div>
+            <div>
+              <a href="/assets/screenshots/iphone-6_9/05_series.png"
+                ><img
+                  class=""
+                  src="/assets/showroom/tv5.avif"
+                  width="420"
+                  height="912"
+                  alt="Series · iPhone"
+                  loading="lazy"
+                  decoding="async"
+                /><span>Series ↗</span></a
+              ><a class="pad" href="/assets/screenshots/ipad-13/05_series.png">iPad</a>
+            </div>
+            <div>
+              <a href="/assets/screenshots/iphone-6_9/06_settings.png"
+                ><img
+                  class=""
+                  src="/assets/showroom/tv6.avif"
+                  width="420"
+                  height="912"
+                  alt="Playlist settings · iPhone"
+                  loading="lazy"
+                  decoding="async"
+                /><span>Playlist settings ↗</span></a
+              ><a class="pad" href="/assets/screenshots/ipad-13/06_settings.png">iPad</a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="bound answers" id="faq">
+        <h2 id="capture-title">Before you start</h2>
+        <div id="capture">
+          <details id="setup">
+            <summary id="setup-title">Where do I get a playlist?</summary>
+            <p id="setup-summary">
+              Use an M3U file, a playlist URL or Xtream credentials from a source you’re authorized to use. Aura TV
+              supplies neither subscriptions nor sign-in details.
+            </p>
+          </details>
+          <details id="features">
+            <summary id="features-title">How do I see the schedule?</summary>
+            <p id="features-summary">
+              When your source offers XMLTV or EPG data, the player can show program times alongside live channels.
+            </p>
+          </details>
+          <details id="privacy">
+            <summary id="privacy-title">How do I keep my sign-in details private?</summary>
+            <p id="privacy-summary">
+              Credentials use secure storage on the device. Prefer HTTPS sources and leave passwords and private
+              URLs out of support messages.
+            </p>
+          </details>
+          <a class="editorial" href="/blog/iptv-player-without-channels/">What comes with an IPTV player? ↗</a>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="bound">
+        <bdi>Aura TV</bdi><a dir="ltr" href="mailto:auratv@mesikalabs.com">auratv@mesikalabs.com</a>
+        <nav aria-label="Footer">
+          <a class="" href="/blog/">Blog</a><a class="" href="/support/">Support</a
+          ><a class="" href="/privacy/">Privacy</a><a class="" href="/terms/">Terms</a>
+        </nav>
+      </div>
     </footer>
-</body>
+  </body>
 </html>
