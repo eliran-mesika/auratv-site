@@ -803,3 +803,155 @@ footer bdi {
     grid-template-columns: repeat(2, 1fr);
   }
 }
+
+/* Keep the product story and source requirements visible beside the first screenshot. */
+.auratv h1:lang(en) {
+  font-size: 46px;
+  line-height: 1.08;
+}
+.sources {
+  font-size: 15px;
+  line-height: 1.4;
+  color: var(--quiet);
+  margin-top: 12px;
+  max-width: 45ch;
+}
+.auratv .convert {
+  padding-top: 20px;
+}
+.story {
+  border-top: 1px solid var(--line);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 9%;
+  padding-block: 68px;
+  align-items: center;
+}
+.story h2 {
+  margin: 12px 0 20px;
+  line-height: 1.1;
+  font-size: 44px;
+  text-wrap: balance;
+}
+.story p {
+  max-width: 43ch;
+  font-size: 20px;
+  color: var(--quiet);
+  text-wrap: pretty;
+}
+.story .kicker,
+.search {
+  font-size: 16px;
+  font-weight: 750;
+  color: var(--accent);
+}
+.search {
+  display: block;
+  width: fit-content;
+  max-width: 100%;
+  margin-bottom: 12px;
+}
+.crop {
+  display: block;
+  width: 420px;
+  max-width: 100%;
+  aspect-ratio: 420/130;
+  overflow: hidden;
+  border-radius: 15px;
+}
+.crop img {
+  width: 100%;
+  transform: translateY(-5.6%);
+}
+.search span + span {
+  line-height: 2.6;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+@media (max-width: 1320px) {
+  .auratv h1:lang(he) {
+    font-size: 65px;
+  }
+}
+@media (max-width: 1230px) {
+  .auratv h1:lang(en) {
+    font-size: 38px;
+  }
+  .auratv h1:lang(he) {
+    font-size: 56px;
+  }
+  .story h2 {
+    font-size: 36px;
+  }
+}
+@media (max-width: 1000px) {
+  .auratv h1:lang(en) {
+    font-size: 30px;
+  }
+  .auratv h1:lang(he) {
+    font-size: 44px;
+  }
+  .story {
+    gap: 5%;
+  }
+  .story p {
+    font-size: 17px;
+  }
+}
+@media (max-width: 780px) {
+  .auratv h1:lang(en) {
+    font-size: 40px;
+  }
+  .auratv h1:lang(he) {
+    font-size: 48px;
+  }
+  .auratv .art {
+    height: 278px;
+  }
+  .auratv .convert {
+    padding-top: 6px;
+  }
+  .story {
+    display: block;
+    max-width: 560px;
+    padding-block: 36px;
+  }
+  .story h2 {
+    margin: 7px 0 14px;
+    font-size: 32px;
+  }
+  .story .search {
+    margin-top: 20px;
+  }
+  .sources {
+    margin-top: 8px;
+    font-size: 14px;
+  }
+}
+@media (max-width: 500px) {
+  .auratv h1:lang(en) {
+    font-size: 33px;
+  }
+  .auratv h1:lang(he) {
+    font-size: 43px;
+  }
+  .auratv .art {
+    height: 246px;
+  }
+}
+@media (max-width: 407px) {
+  .auratv h1:lang(en) {
+    font-size: 30px;
+  }
+}
+@media (max-width: 370px) {
+  .auratv h1:lang(en) {
+    font-size: 26px;
+  }
+  .auratv h1:lang(he) {
+    font-size: 37px;
+  }
+  .auratv .art {
+    height: 212px;
+  }
+}
