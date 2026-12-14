@@ -59,36 +59,117 @@
     <link rel="alternate" hreflang="en" href="https://auratv.mesikalabs.com/" />
     <link rel="alternate" hreflang="he" href="https://auratv.mesikalabs.com/he/" />
     <link rel="alternate" hreflang="x-default" href="https://auratv.mesikalabs.com/" />
-    <link rel="stylesheet" href="/assets/showroom/app.css" />
+    <meta name="theme-color" content="#040b17" />
+    <script defer src="/assets/showroom/cinema.js"></script>
+    <link rel="stylesheet" href="/assets/showroom/app.css?v=2" />
     <script defer src="/assets/showroom/showcase.js"></script>
   </head>
   <body class="auratv" id="top">
     <a class="skip" href="#content">Skip to content</a>
-    <header class="bound">
-      <a href="https://mesikalabs.com/" class="brand" dir="ltr"
-        ><svg viewBox="0 0 160 100" aria-hidden="true">
-          <path fill="currentColor" d="M0 43 47 3a3 3 0 0 1 4 0v58L3 99a2 2 0 0 1-3-2Z" />
-          <path fill="var(--ink)" d="m49 2 63 37v58a3 3 0 0 1-3 0L49 61Z" />
-          <path fill="currentColor" d="m111 39 46-37a2 2 0 0 1 3 2v57l-49 37Z" /></svg
-        >MesikaLabs</a
-      >
-      <nav aria-label="Main">
-        <a class="wide" href="#screenshots">Screens</a><a class="" href="/blog/">Blog</a
-        ><a class="" href="/support/">Support</a><a class="locale" hreflang="he" lang="he" href="/he/">עברית</a>
-      </nav>
-    </header>
-    <main id="content">
-      <div class="hero bound">
-        <div class="intro">
-          <p class="product">
-            <img src="/assets/showroom/icon.webp" alt="" width="48" height="48" /><bdi>Aura TV</bdi>
+
+    <main>
+      <div class="opening">
+        <div class="scenery" aria-hidden="true"><div class="backdrop"></div></div>
+        <header class="bound">
+          <a class="logo" dir="ltr" href="#top"
+            ><img src="/assets/showroom/icon.webp" width="44" height="44" alt="" />Aura TV</a
+          >
+          <nav aria-label="Main">
+            <a class="wide" href="#screenshots">Screens</a><a href="/blog/">Blog</a
+            ><a href="/support/">Support</a><a class="locale" hreflang="he" lang="he" href="/he/">עברית</a>
+          </nav>
+        </header>
+        <section id="content" class="hero bound" aria-labelledby="hero-title">
+          <div class="copy">
+            <h1 id="hero-title">Your playlist. <span>On the big screen.</span></h1>
+            <p>
+              Bring your M3U playlist or Xtream account. Find live TV, movies and series in one player. No
+              content included.
+            </p>
+            <div class="actions">
+              <a dir="ltr" href="https://apps.apple.com/app/id6762010608"
+                ><svg aria-hidden="true" viewBox="0 0 24 24">
+                  <path
+                    d="M17.2 1c.2 2.4-1.7 5-4.4 5.1 0-2.4 2-4.9 4.4-5.1ZM20.9 8c-3.5 2.1-3.3 7.3.6 8.9C20.2 20.5 18.5 23 16.6 23c-1.6 0-2.1-1-4.3-1-2 0-2.6 1-4.1 1C5.1 23 1 15.6 2.9 10.5 4.5 6.2 7.8 5.6 10.4 6.6c2.4 1.1 3.2-.4 5.9-.6 1.9-.1 3.5.7 4.6 2Z"
+                  /></svg
+                >App Store</a
+              >
+              <a dir="ltr" href="https://play.google.com/store/apps/details?id=com.aura.tv"
+                ><svg aria-hidden="true" viewBox="0 0 24 24">
+                  <path
+                    d="M3 2.8v18.4L12 12ZM4.2 1.9l8.9 9 2.9-3ZM4.2 22.1l8.9-9 2.9 3ZM14.2 12l3.2-3.3 4.3 2.3q1.7 1 0 2l-4.3 2.3Z"
+                  /></svg
+                >Google Play</a
+              >
+            </div>
+          </div>
+          <div class="stage" id="samsung-preview" role="group" aria-label="Samsung TV preview">
+            <a class="screen" href="/assets/screenshots/samsung/en/01-live.jpg">
+              <img
+                src="/assets/screenshots/samsung/en/01-live-960.webp"
+                alt="Live channel grid with category filters and Blue Current selected"
+                width="960"
+                height="540"
+                fetchpriority="high"
+              />
+              <span class="sr">View full size</span>
+            </a>
+            <div class="switch">
+              <a
+                href="/assets/screenshots/samsung/en/01-live.jpg"
+                data-alt="Live channel grid with category filters and Blue Current selected"
+                ><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 5h20v13H2ZM8 22h8M12 18v4" /></svg
+                >Live TV</a
+              ><a
+                href="/assets/screenshots/samsung/en/02-movies.jpg"
+                data-alt="Movie library with poster artwork and sorting options"
+                ><svg aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M2 4h20v16H2ZM2 10h20M4 10l4-6M11 10l4-6M18 10l4-6" /></svg
+                >Movies</a
+              ><a
+                href="/assets/screenshots/samsung/en/03-series.jpg"
+                data-alt="Series library with category filters and cover artwork"
+                ><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 8h20v13H2ZM5 4h14" /></svg>Series</a
+              ><a
+                href="/assets/screenshots/samsung/en/04-search.jpg"
+                data-alt="Title search showing results from the sample library"
+                ><svg aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M17 17l5 5M18 10a8 8 0 1 1-16 0 8 8 0 0 1 16 0" /></svg
+                >Search</a
+              >
+            </div>
+          </div>
+        </section>
+        <div class="strip bound">
+          <span>Samsung TV preview with sample artwork.</span>
+          <button id="try-remote" hidden aria-haspopup="dialog">
+            <svg aria-hidden="true" viewBox="0 0 24 24">
+              <path
+                d="M10 2h4q3 0 3 3v14q0 3-3 3h-4q-3 0-3-3V5q0-3 3-3ZM14 8a2 2 0 1 1-4 0 2 2 0 1 1 4 0ZM10 14h.3m3.4 0h.3m-4 3h.3m3.4 0h.3"
+              /></svg
+            >Try the remote
+          </button>
+          <div>
+            <a class="guide" href="/google-tv/">Install on Google TV</a>
+            <a class="guide" lang="he" dir="rtl" href="/he/google-tv/">מדריך בעברית</a>
+          </div>
+        </div>
+      </div>
+      <section class="story bound" aria-labelledby="story-title">
+        <div>
+          <h2 id="story-title">One minute to kickoff.</h2>
+          <p>
+            We built Aura TV for that moment when the match is about to start and you’re still scrolling
+            through your playlist.
           </p>
-          <h1 id="hero-title">We wanted to watch. <span>So we built a player.</span></h1>
-          <p class="lead">
-            We got tired of paying for players that couldn’t find a channel on our list, froze mid-show or wouldn’t
-            open at all.
+          <p>
+            Search by channel name and save it to Favorites. When the next match comes around, it’s right
+            there.
           </p>
-          <p class="sources">Use your own M3U or Xtream source. No channels included.</p>
+          <a class="guide" href="/assets/screenshots/iphone-6_9/03_live.png"
+            >See channel search on iPhone ↗</a
+          >
+          <p class="platform">iPhone, iPad, Android, Android TV & Google TV</p>
         </div>
         <section class="showcase" aria-label="App screens">
           <figure class="feature" data-name="Connect a playlist">
@@ -99,14 +180,14 @@
                 width="420"
                 height="912"
                 alt="Connect a playlist"
-                fetchpriority="high"
+                loading="lazy"
               /><img
                 class="tablet"
                 src="/assets/showroom/pad1.avif"
                 width="520"
                 height="693"
                 alt=""
-                fetchpriority="high"
+                loading="lazy"
               />
             </div>
             <figcaption>Connect a playlist</figcaption>
@@ -257,104 +338,57 @@
             ><span class="sr" role="status" aria-atomic="true"></span>
           </div>
         </section>
-        <div class="convert">
-          <p class="platform">iPhone, iPad, Android, Android TV & Google TV</p>
-          <div class="actions">
-            <a class="cta" href="https://apps.apple.com/app/id6762010608"><span dir="ltr">App Store ↗</span></a
-            ><a class="cta play" href="https://play.google.com/store/apps/details?id=com.aura.tv"
-              ><span dir="ltr">Google Play ↗</span></a
-            >
-          </div>
-          <a class="guide" href="/google-tv/">Install on Google TV</a>
-          <a class="guide" lang="he" dir="rtl" href="/he/google-tv/">מדריך בעברית</a>
-        </div>
-      </div>
-      <section class="story bound" aria-labelledby="story-title">
-        <div>
-          <p class="kicker">Why we built Aura TV</p>
-          <h2 id="story-title">One minute to kickoff.</h2>
-          <p>
-            That’s when we judge a player. Can we find the channel we want, hit play and forget about the app for
-            the rest of the match?
-          </p>
-        </div>
-        <div>
-          <a class="search" href="/assets/screenshots/iphone-6_9/03_live.png"
-            ><span class="crop"
-              ><img src="/assets/showroom/tv3.avif" alt="" loading="lazy" width="420" height="912" /></span
-            ><span>Open the full channel search screen ↗</span></a
-          >
-          <p>
-            In Aura TV, search your playlist by channel name. Save the channel to Favorites and it’s right there
-            for the next match.
-          </p>
-        </div>
       </section>
+      <dialog id="zoom" aria-label="Full-size screenshot">
+        <button class="close" aria-label="Close">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 6l12 12M6 18 18 6" /></svg>
+        </button>
+      </dialog>
+      <dialog id="remote" aria-labelledby="remote-title" aria-describedby="instructions">
+        <div class="remote-head">
+          <h2 id="remote-title">Try the remote</h2>
+          <button class="close" aria-label="Close">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 6l12 12M6 18 18 6" /></svg>
+          </button>
+        </div>
+        <p id="instructions">Use the arrows to browse the sample library. Press OK to zoom in or out.</p>
+        <div class="console">
+          <div class="library">
+            <div class="posters"></div>
+            <div class="poster large" hidden></div>
+            <bdi class="selection" role="status" dir="ltr"></bdi>
+          </div>
+          <div class="pad" dir="ltr">
+            <button class="up" aria-label="Up">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 15l7-7 7 7" /></svg>
+            </button>
+            <button class="left" aria-label="Left">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" /></svg>
+            </button>
+            <button class="ok" autofocus aria-pressed="false">OK</button>
+            <button class="right" aria-label="Right">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" /></svg>
+            </button>
+            <button class="down" aria-label="Down">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 9l7 7 7-7" /></svg>
+            </button>
+          </div>
+        </div>
+      </dialog>
       <section class="proof" id="screenshots">
         <div class="bound">
           <div class="heading">
             <h2 id="screens-title">From playlist to playback</h2>
             <p>
-              Sample content in these screens illustrates the player. Your provider determines what appears in your
-              library.
+              Sample content in these screens illustrates the player. Your provider determines what appears in
+              your library.
             </p>
           </div>
-          <section class="samsung-preview" id="samsung-preview" aria-labelledby="samsung-preview-title">
-            <h3 id="samsung-preview-title">A closer look at Aura TV on Samsung</h3>
-            <p>Browse live channels, movies, and series with the TV remote. Select a screenshot to see the full-size interface.</p>
-            <div class="samsung-gallery">
-              <a href="/assets/screenshots/samsung/en/01-live.jpg">
-                <img
-                  src="/assets/screenshots/samsung/en/01-live-960.webp"
-                  width="960"
-                  height="540"
-                  alt="Live channel grid with category filters and Blue Current selected"
-                  loading="lazy"
-                  decoding="async"
-                />
-                <span>Live TV <span aria-hidden="true">↗</span></span>
-              </a>
-              <a href="/assets/screenshots/samsung/en/02-movies.jpg">
-                <img
-                  src="/assets/screenshots/samsung/en/02-movies-960.webp"
-                  width="960"
-                  height="540"
-                  alt="Movie library with poster artwork and sorting options"
-                  loading="lazy"
-                  decoding="async"
-                />
-                <span>Movies <span aria-hidden="true">↗</span></span>
-              </a>
-              <a href="/assets/screenshots/samsung/en/03-series.jpg">
-                <img
-                  src="/assets/screenshots/samsung/en/03-series-960.webp"
-                  width="960"
-                  height="540"
-                  alt="Series library with category filters and cover artwork"
-                  loading="lazy"
-                  decoding="async"
-                />
-                <span>Series <span aria-hidden="true">↗</span></span>
-              </a>
-              <a href="/assets/screenshots/samsung/en/04-search.jpg">
-                <img
-                  src="/assets/screenshots/samsung/en/04-search-960.webp"
-                  width="960"
-                  height="540"
-                  alt="Title search showing results from the sample library"
-                  loading="lazy"
-                  decoding="async"
-                />
-                <span>Search <span aria-hidden="true">↗</span></span>
-              </a>
-            </div>
-          </section>
           <h3 class="phone-screenshot-title">On iPhone and iPad</h3>
           <div class="gallery">
             <div>
               <a href="/assets/screenshots/iphone-6_9/01_onboarding.png"
                 ><img
-                  class=""
                   src="/assets/showroom/tv1.avif"
                   width="420"
                   height="912"
@@ -367,7 +401,6 @@
             <div>
               <a href="/assets/screenshots/iphone-6_9/02_add_source.png"
                 ><img
-                  class=""
                   src="/assets/showroom/tv2.avif"
                   width="420"
                   height="912"
@@ -380,7 +413,6 @@
             <div>
               <a href="/assets/screenshots/iphone-6_9/03_live.png"
                 ><img
-                  class=""
                   src="/assets/showroom/tv3.avif"
                   width="420"
                   height="912"
@@ -393,7 +425,6 @@
             <div>
               <a href="/assets/screenshots/iphone-6_9/04_movies.png"
                 ><img
-                  class=""
                   src="/assets/showroom/tv4.avif"
                   width="420"
                   height="912"
@@ -406,7 +437,6 @@
             <div>
               <a href="/assets/screenshots/iphone-6_9/05_series.png"
                 ><img
-                  class=""
                   src="/assets/showroom/tv5.avif"
                   width="420"
                   height="912"
@@ -419,7 +449,6 @@
             <div>
               <a href="/assets/screenshots/iphone-6_9/06_settings.png"
                 ><img
-                  class=""
                   src="/assets/showroom/tv6.avif"
                   width="420"
                   height="912"
@@ -438,33 +467,37 @@
           <details id="setup">
             <summary id="setup-title">Where do I get a playlist?</summary>
             <p id="setup-summary">
-              Use an M3U file, a playlist URL or Xtream credentials from a source you’re authorized to use. Aura TV
-              supplies neither subscriptions nor sign-in details.
+              Use an M3U file, a playlist URL or Xtream credentials from a source you’re authorized to use.
+              Aura TV supplies neither subscriptions nor sign-in details.
             </p>
           </details>
           <details id="features">
             <summary id="features-title">How do I see the schedule?</summary>
             <p id="features-summary">
-              When your source offers XMLTV or EPG data, the player can show program times alongside live channels.
+              On iPhone and iPad, connect a source with XMLTV or EPG data to see program times alongside live
+              channels.
             </p>
           </details>
           <details id="privacy">
             <summary id="privacy-title">How do I keep my sign-in details private?</summary>
             <p id="privacy-summary">
-              Credentials use secure storage on the device. Prefer HTTPS sources and leave passwords and private
-              URLs out of support messages.
+              Credentials use secure storage on the device. Prefer HTTPS sources and leave passwords and
+              private URLs out of support messages.
             </p>
           </details>
-          <a class="editorial" href="/blog/iptv-player-without-channels/">What comes with an IPTV player? ↗</a>
+          <a class="editorial" href="/blog/iptv-player-without-channels/"
+            >What comes with an IPTV player? ↗</a
+          >
         </div>
       </section>
     </main>
     <footer>
       <div class="bound">
-        <bdi>Aura TV</bdi><a dir="ltr" href="mailto:auratv@mesikalabs.com">auratv@mesikalabs.com</a>
+        <a href="https://mesikalabs.com/" dir="ltr">MesikaLabs</a
+        ><a dir="ltr" href="mailto:auratv@mesikalabs.com">auratv@mesikalabs.com</a>
         <nav aria-label="Footer">
-          <a class="" href="/blog/">Blog</a><a class="" href="/support/">Support</a
-          ><a class="" href="/privacy/">Privacy</a><a class="" href="/terms/">Terms</a>
+          <a href="/blog/">Blog</a><a href="/support/">Support</a><a href="/privacy/">Privacy</a
+          ><a href="/terms/">Terms</a>
         </nav>
       </div>
     </footer>

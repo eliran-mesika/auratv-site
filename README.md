@@ -44,6 +44,17 @@ grep -RInE 'app-icon|apple-touch-icon|favicon|og:image|twitter:image|manifest' .
 curl -I -L https://auratv.mesikalabs.com/ https://auratv.mesikalabs.com/support/ https://auratv.mesikalabs.com/privacy/ https://auratv.mesikalabs.com/terms/ https://auratv.mesikalabs.com/blog/ https://auratv.mesikalabs.com/blog/feed.json https://auratv.mesikalabs.com/robots.txt https://auratv.mesikalabs.com/sitemap.xml
 ```
 
+### Homepage regression checks
+
+Run `python3 -m http.server 8087 --bind 127.0.0.1` from the site root. With Node, `playwright-core`, Chrome and the matching Playwright WebKit browser available, run the following from another terminal.
+
+```bash
+node scripts/check_showroom.cjs
+WEBKIT=1 node scripts/check_showroom.cjs
+```
+
+The checks cover both languages, mobile emulation, app store emphasis, remote controls, TV screenshot zoom, device navigation and FAQs. An optional base URL argument selects a deployed preview.
+
 ## Publish
 
 1. Create a public GitHub repository named `auratv-site`.
