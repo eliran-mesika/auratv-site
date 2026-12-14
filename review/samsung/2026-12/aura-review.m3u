@@ -1,0 +1,11 @@
+#EXTM3U
+#EXTINF:-1 group-title="Live",Amber Station
+station-1/index.m3u8
+#EXTINF:-1 group-title="Live",Blue Station
+station-2/index.m3u8
+#EXTINF:-1 group-title="Live",Green Station
+station-3/index.m3u8
+#EXTINF:-1 group-title="Movies",Color Study
+color-study.mp4
+#EXTINF:-1 group-title="Series",The Workshop S01E01
+workshop-s01e01.mp4
