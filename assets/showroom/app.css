@@ -955,3 +955,51 @@ footer bdi {
     height: 212px;
   }
 }
+
+.samsung-preview {
+  margin-block: clamp(30px, 5vw, 60px);
+}
+.samsung-preview h3,
+.phone-screenshot-title {
+  font-size: clamp(23px, 3vw, 32px);
+  line-height: 1.2;
+}
+.samsung-preview > p {
+  max-inline-size: 60ch;
+  margin-block: 8px 22px;
+}
+.samsung-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(16px, 3vw, 30px);
+}
+.samsung-gallery a {
+  display: grid;
+  gap: 9px;
+  font-weight: 700;
+  text-decoration: none;
+}
+.samsung-gallery a:hover > span {
+  text-decoration: underline;
+}
+.samsung-gallery a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+  border-radius: 12px;
+}
+.samsung-gallery img {
+  display: block;
+  inline-size: 100%;
+  block-size: auto;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: #0b1629;
+}
+.phone-screenshot-title + .gallery {
+  margin-block-start: 22px;
+}
+@media (max-width: 600px) {
+  .samsung-gallery {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
