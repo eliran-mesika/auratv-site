@@ -88,7 +88,7 @@ async function check(browser, lang, device) {
     );
   }
   assert.equal(await loc(".gallery a").count(), 12);
-  for (const id of ["setup", "features", "privacy"]) {
+  for (const id of ["setup", "premium", "features", "privacy"]) {
     await press("#" + id + " summary");
     assert.ok(await loc("#" + id + " p").isVisible());
   }
