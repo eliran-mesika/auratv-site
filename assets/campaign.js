@@ -5,7 +5,8 @@
     "appcircle", "macrumors", "donanimhaber", "vibecrew", "producthunt",
     "disquiet", "devcircle", "untag", "kodeco", "androiddevelopers",
     "androidhilfe", "androidcentral", "getindieapps", "truelaunch",
-    "indieapps", "ideavalu", "iptvapps", "ruliweb", "geeknews", "indiehackers"
+    "indieapps", "ideavalu", "iptvapps", "ruliweb", "geeknews", "indiehackers",
+    "frandroid", "androidforumseu"
   ];
   const aliases = new Map([
     ["indie-apps.com", "indieapps"], ["getindieapps.com", "getindieapps"],
