@@ -51,6 +51,12 @@ for (const k of sources) {
       assert.equal(page.url(),base+"/get/"+q);
     }
     assert.deepEqual(outgoing,[]);
+    for(const source of ["frandroid", "androidforumseu"]) {
+      await page.goto(base+"/?utm_source="+source);
+      const hrefs = await page.locator("a").evaluateAll(items=>items.map(a=>a.href));
+      assert.ok(hrefs.includes(links(source).play));
+      assert.ok(hrefs.includes(links(source).apple));
+    }
     for(const store of ["apple","play"]) {
       const destination = links("iptvapps")[store];
       await page.goto(base+"/get/?"+store+"=iptvapps",{waitUntil:"commit"});
