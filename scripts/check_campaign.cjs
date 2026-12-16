@@ -51,7 +51,7 @@ for (const k of sources) {
       assert.equal(page.url(),base+"/get/"+q);
     }
     assert.deepEqual(outgoing,[]);
-    for(const source of ["frandroid", "androidforumseu"]) {
+    for(const source of sources) {
       await page.goto(base+"/?utm_source="+source);
       const hrefs = await page.locator("a").evaluateAll(items=>items.map(a=>a.href));
       assert.ok(hrefs.includes(links(source).play));
