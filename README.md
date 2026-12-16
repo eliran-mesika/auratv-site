@@ -61,3 +61,11 @@ The checks cover both languages, mobile emulation, app store emphasis, remote co
 2. Push this folder to the repository root on the `main` branch.
 3. Enable GitHub Pages from the branch root.
 4. Wait for Pages to publish, then verify all four URLs return `200`.
+
+## Campaign links
+
+The four download surfaces share `assets/campaign.js`. Run `node -p "require('./assets/campaign').links('ideavalu')"` to generate public links. Use one stable label per channel. Source labels are shared by all visitors from the same channel. Do not add personal identifiers. An Apple campaign token uses the public provider ID from App Store Connect. Google gets top-level UTM tags and an encoded Install Referrer. A click cannot prove a subscription.
+
+A known source propagates via links between English, Hebrew and the TV guides. No cookies, local storage, pixels or new collection endpoints. Unknown or conflicting sources retain the ordinary links. On forums that corrupt ampersands, use the single-parameter Apple and Play links under `/get/`. The fallback page only offers the official stores. No arbitrary redirect targets. To roll back, preserve the fallback page so posted links remain usable.
+
+Run `node scripts/check_campaign.cjs http://127.0.0.1:8087` with the same local server, Chrome and playwright-core as the showroom tests. External requests are stubbed in this test.
