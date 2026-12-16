@@ -7,7 +7,9 @@
     "androidhilfe", "androidcentral", "getindieapps", "truelaunch",
     "indieapps", "ideavalu", "iptvapps", "ruliweb", "geeknews", "indiehackers",
     "frandroid", "androidforumseu",
-    "produk", "devmode", "appduo", "techmag", "awesomeiptv", "alternativeto"
+    "produk", "devmode", "appduo", "techmag", "awesomeiptv", "alternativeto",
+    "pltvdirectfr", "plkulturechronikfr", "plandroidponselcom",
+    "plxatakahomecom", "pljustgeekfr", "plvomcomua"
   ];
   const aliases = new Map([
     ["indie-apps.com", "indieapps"], ["getindieapps.com", "getindieapps"],
