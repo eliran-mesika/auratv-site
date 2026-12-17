@@ -33,7 +33,12 @@ async function interact(page) {
   }
   const summaries = await page.locator('details > summary:visible').all();
   for (const summary of summaries) await summary.press('Enter');
-  if (summaries.length) await scan(page, 'disclosures');
+  const map = page.locator('#site-map');
+  assert(await map.locator('details[open]').count(), 'Keyboard must open the site map');
+  const paths = await map.locator('a:visible').evaluateAll(links => links.map(a => a.pathname));
+  assert(paths.includes('/') && paths.includes('/he/'), 'Missing home page');
+  assert.equal(new Set(paths).size, paths.length, 'Duplicate site map destination');
+  await scan(page, 'disclosures');
   for (const selector of ['.feature:not([inert]) [data-demo]', '#skins .skin', '#try-remote', '.stage .screen']) {
     const trigger = page.locator(selector).first();
     if (!await trigger.isVisible()) continue;
