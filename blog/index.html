@@ -33,8 +33,10 @@
     footer { padding: 42px 0; color: var(--muted); }
     @media (max-width: 640px) { h1 { font-size: 2.65rem; line-height: 1.02; } }
   </style>
+  <link rel="stylesheet" href="/assets/accessibility.css">
 </head>
 <body>
+  <a class="access-skip" href="#content">Skip to content</a>
   <header>
     <a class="brand" href="../"><img src="../assets/app-icon.png" alt="" width="1024" height="1024">Aura TV</a>
     <nav aria-label="Blog navigation">
@@ -44,7 +46,7 @@
       <a href="feed.json">Feed</a>
     </nav>
   </header>
-  <main>
+  <main id="content" tabindex="-1">
     <section class="hero">
       <p class="meta">Aura TV blog</p>
       <h1>IPTV player setup, without the fog machine.</h1>
@@ -57,7 +59,7 @@
     </article>
   </main>
   <footer>
-    Support: <a href="mailto:auratv@mesikalabs.com">auratv@mesikalabs.com</a>
+    Support: <a href="mailto:auratv@mesikalabs.com">auratv@mesikalabs.com</a> <a class="access-link" href="/accessibility/">Accessibility statement</a>
   </footer>
 </body>
 </html>

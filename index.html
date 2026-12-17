@@ -64,6 +64,7 @@
     <script defer src="/assets/showroom/cinema.js"></script>
     <link rel="stylesheet" href="/assets/showroom/app.css?v=2" />
     <script defer src="/assets/showroom/showcase.js"></script>
+    <link rel="stylesheet" href="/assets/accessibility.css">
   </head>
   <body class="auratv" id="top">
     <a class="skip" href="#content">Skip to content</a>
@@ -80,7 +81,7 @@
             ><a href="/support/">Support</a><a class="locale" hreflang="he" lang="he" href="/he/">עברית</a>
           </nav>
         </header>
-        <section id="content" class="hero bound" aria-labelledby="hero-title">
+        <section id="content" tabindex="-1" class="hero bound" aria-labelledby="hero-title">
           <div class="copy">
             <h1 id="hero-title">Your playlist. <span>On the big screen.</span></h1>
             <p>
@@ -507,7 +508,7 @@
         ><a dir="ltr" href="mailto:auratv@mesikalabs.com">auratv@mesikalabs.com</a>
         <nav aria-label="Footer">
           <a href="/blog/">Blog</a><a href="/support/">Support</a><a href="/privacy/">Privacy</a
-          ><a href="/terms/">Terms</a>
+          ><a href="/terms/">Terms</a> <a class="access-link" href="/accessibility/">Accessibility statement</a>
         </nav>
       </div>
     </footer>

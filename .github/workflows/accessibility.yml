@@ -1,0 +1,40 @@
+name: Website accessibility
+on:
+  pull_request:
+  workflow_dispatch:
+  schedule:
+    - cron: "23 4 5 * *"
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install browser checks outside the site
+        run: |
+          npm install --prefix "$RUNNER_TEMP/audit" --no-audit --no-fund playwright@1.66.0 axe-core@4.14.1
+          "$RUNNER_TEMP/audit/node_modules/.bin/playwright" install --with-deps chromium
+      - name: Test keyboard navigation, statements, layouts and accessibility
+        run: |
+          export NODE_PATH="$RUNNER_TEMP/audit/node_modules"
+          if [ "$GITHUB_EVENT_NAME" = schedule ]; then
+            url=https://auratv.mesikalabs.com/
+          else
+            python3 -m http.server 8621 --bind 127.0.0.1 --directory . &
+            pid=$!
+            trap 'kill "$pid"' EXIT
+            url=http://127.0.0.1:8621/
+            curl -fsS --retry 5 --retry-connrefused "$url" >/dev/null
+          fi
+          node .github/accessibility.cjs "$url" > "$GITHUB_WORKSPACE/audit.jsonl"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: website-accessibility
+          path: audit.jsonl
+          retention-days: 90

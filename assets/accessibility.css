@@ -1,0 +1,71 @@
+/* Keep keyboard navigation visible on dark artwork and light policy pages. */
+html { scroll-padding-block: 1rem; }
+body :focus-visible {
+  outline: 3px solid #0749ad;
+  outline-offset: 2px;
+  box-shadow: 0 0 0 6px white;
+}
+body .access-skip:not(:focus) {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+body .access-skip:focus {
+  position: fixed;
+  z-index: 10000;
+  inset-block-start: 1rem;
+  inset-inline-start: 1rem;
+  padding: .8rem 1rem;
+  background: #fff;
+  color: #10234a;
+  font: 700 1rem/1.5 system-ui, sans-serif;
+}
+body a.access-link {
+  text-decoration: underline;
+  text-underline-offset: .2em;
+  font: 600 1rem/1.5 system-ui, sans-serif;
+  letter-spacing: normal;
+}
+footer nav, footer .footer-links { flex-wrap: wrap; }
+body .access-footer { padding: 1.5rem; text-align: center; }
+body .access-footer a { color: inherit; }
+:where(h1, h2, h3, p, li, a) { overflow-wrap: anywhere; }
+@media (prefers-reduced-motion: reduce) {
+  html, body, body * { scroll-behavior: auto !important; }
+  body *, body *::before, body *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition: none !important;
+  }
+}
+
+.statement {
+  margin: 0;
+  background: #f6f8fb;
+  color: #192942;
+  font: 1.125rem/1.65 system-ui, sans-serif;
+}
+.statement header { background: #101d32; color: white; }
+.statement nav, .statement main {
+  width: min(42rem, 100% - 3rem);
+  margin-inline: auto;
+}
+.statement nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .75rem 1.5rem;
+  padding-block: 1.25rem;
+}
+.statement nav a { color: white; }
+.statement nav a:first-child { margin-inline-end: auto; font-weight: 750; }
+.statement a { color: #124faa; text-underline-offset: .18em; }
+.statement main { padding-block: clamp(2rem, 6vw, 4rem); }
+.statement h1, .statement h2 { line-height: 1.2; }
+.statement h1 { font-size: clamp(2rem, 5vw, 3rem); margin: 0; }
+.statement h2 { font-size: 1.4rem; margin: 2rem 0 .5rem; }
+.statement p { margin: .6rem 0; }
+.statement time { display: block; color: #465978; margin-block: .6rem 2rem; }
+.statement address { font-style: normal; font-weight: 650; }

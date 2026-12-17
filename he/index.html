@@ -64,6 +64,7 @@
     <script defer src="/assets/showroom/cinema.js"></script>
     <link rel="stylesheet" href="/assets/showroom/app.css?v=2" />
     <script defer src="/assets/showroom/showcase.js"></script>
+    <link rel="stylesheet" href="/assets/accessibility.css">
   </head>
   <body class="auratv" id="top">
     <a class="skip" href="#content">דילוג לתוכן</a>
@@ -80,7 +81,7 @@
             ><a class="locale" hreflang="en" lang="en" href="/">English</a>
           </nav>
         </header>
-        <section id="content" class="hero bound" aria-labelledby="hero-title">
+        <section id="content" tabindex="-1" class="hero bound" aria-labelledby="hero-title">
           <div class="copy">
             <h1 id="hero-title">הרשימה שלכם. <span>על המסך הגדול.</span></h1>
             <p>
@@ -489,7 +490,7 @@
         ><a dir="ltr" href="mailto:auratv@mesikalabs.com">auratv@mesikalabs.com</a>
         <nav aria-label="קישורים נוספים">
           <a href="/blog/">בלוג</a><a href="/support/">תמיכה</a><a href="/privacy/">פרטיות</a
-          ><a href="/terms/">תנאים</a>
+          ><a href="/terms/">תנאים</a> <a class="access-link" href="/he/accessibility/">הצהרת נגישות</a>
         </nav>
       </div>
     </footer>

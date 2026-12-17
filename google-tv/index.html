@@ -13,13 +13,15 @@
     <script defer src="/assets/campaign.js"></script>
     <link rel="stylesheet" href="/assets/policy.css">
     <style>ol {padding-inline:1.5rem 0} li {margin-block:1rem} h1 {text-wrap:balance} .policy-shell {overflow-wrap:anywhere} .nav-shell {flex-wrap:wrap;padding-block:.7rem} a:focus-visible {outline:3px solid var(--accent); outline-offset:4px}</style>
+  <link rel="stylesheet" href="/assets/accessibility.css">
 </head>
 <body>
+  <a class="access-skip" href="#content">Skip to content</a>
     <header class="site-header"><nav class="nav-shell">
         <a class="brand-link" href="/"><img src="/assets/app-icon.png" alt="" width="40" height="40">Aura TV</a>
         <div class="nav-links"><a href="/support/">Support</a><a href="/he/google-tv/" lang="he">עברית</a></div>
     </nav></header>
-    <main class="policy-shell">
+    <main id="content" tabindex="-1" class="policy-shell">
         <h1>Install Aura TV on Google TV and Android TV</h1>
         <p>Aura TV plays sources you add yourself. The app does not supply channels, playlists or content.</p>
         <p><a class="support-button" href="https://play.google.com/store/apps/details?id=com.aura.tv">Open Aura TV in Google Play</a></p>
@@ -38,6 +40,6 @@
     <p>If your version offers <strong>Use phone</strong>, scan the QR code with the phone camera. Check that the six digits match on both screens. Enter your M3U URL or Xtream details on the phone and send them. On the TV, select <strong>Approve and import</strong>. If you did not send the request, select <strong>Decline</strong>.</p>
     <p>If the option is missing, use the remote. If the connection drops after you send, select <strong>Reconnect</strong> on your phone to check delivery. If you still don’t see a result, check your TV library before scanning again. Keep the code and link private. <a href="/privacy/#phone-setup">How phone setup works</a></p>
     </main>
-    <footer class="site-footer"><a href="/support/">Support</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/blog/">Blog</a></footer>
+    <footer class="site-footer"><a href="/support/">Support</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/blog/">Blog</a> <a class="access-link" href="/accessibility/">Accessibility statement</a></footer>
 </body>
 </html>
