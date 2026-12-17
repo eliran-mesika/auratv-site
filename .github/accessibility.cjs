@@ -60,6 +60,12 @@ async function preferences(page, language) {
   assert(box && box.y >= 0 && box.y + box.height <= 720 && box.height >= 44);
   await open.press('Enter');
   await panel.waitFor();
+  const label = (await open.innerText()).trim();
+  assert.equal(await open.getAttribute('aria-controls'), 'access-panel');
+  assert.equal(await panel.getByRole('heading', { name: label, level: 2 }).count(), 1);
+  assert.equal(await page.getByRole('dialog', { name: label }).count(), 1);
+  assert.match(await panel.locator('#access-hint').textContent(), /Esc/);
+  assert.equal(await panel.getAttribute('aria-describedby'), 'access-hint');
   assert.equal(await panel.locator('a').getAttribute('href'), target);
   assert(await panel.locator('button[autofocus]').evaluate(e => e === document.activeElement));
   await scan(page, 'settings');

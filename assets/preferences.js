@@ -4,20 +4,27 @@
   const panel = document.createElement("dialog");
   if (!trigger || !panel.showModal) return;
 
-  const [title, close, size, contrast, links, motion, reset, statement, done] = {
+  const [title, close, size, contrast, links, motion, reset, statement, done, hint] = {
     en: ["Accessibility", "Close", "Text size", "High contrast", "Underline links", "Reduce motion",
-      "Reset settings", "Accessibility statement", "Settings reset"],
+      "Reset settings", "Accessibility statement", "Settings reset",
+      "Changes apply immediately. Press Escape to close."],
     he: ["נגישות", "סגירה", "גודל טקסט", "ניגודיות גבוהה", "קו תחתון לקישורים", "הפחתת תנועה",
-      "איפוס הגדרות", "הצהרת נגישות", "ההגדרות אופסו"],
+      "איפוס הגדרות", "הצהרת נגישות", "ההגדרות אופסו",
+      "השינויים חלים מיד. לסגירה לחצו על מקש Escape."],
     ko: ["접근성", "닫기", "글자 크기", "고대비", "링크 밑줄", "동작 줄이기",
-      "설정 초기화", "접근성 안내", "설정이 초기화되었습니다"],
+      "설정 초기화", "접근성 안내", "설정이 초기화되었습니다",
+      "변경 사항은 즉시 적용됩니다. 닫으려면 Esc 키를 누르세요."],
   }[root.lang];
   const path = { en: "/", he: "/he/", ko: "/ko/" }[root.lang];
   panel.id = "access-panel";
+  trigger.setAttribute("aria-controls", panel.id);
   panel.setAttribute("aria-labelledby", "access-title");
+  // Supply a short description so readers do not assemble one from every control.
+  panel.setAttribute("aria-describedby", "access-hint");
   panel.innerHTML = `
+    <span id="access-hint" hidden>${hint}</span>
     <form method="dialog">
-      <div><strong id="access-title">${title}</strong><button autofocus>${close}</button></div>
+      <div><h2 id="access-title">${title}</h2><button autofocus>${close}</button></div>
       <label>${size}
         <select name="scale" dir="ltr">
           <option value="1">100%</option><option value="1.25">125%</option>
