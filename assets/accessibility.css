@@ -64,8 +64,166 @@ body .access-footer a { color: inherit; }
 .statement a { color: #124faa; text-underline-offset: .18em; }
 .statement main { padding-block: clamp(2rem, 6vw, 4rem); }
 .statement h1, .statement h2 { line-height: 1.2; }
-.statement h1 { font-size: clamp(2rem, 5vw, 3rem); margin: 0; }
+.statement h1 { font-size: clamp(2rem, calc(5vw * var(--text-scale, 1)), 3rem); margin: 0; }
 .statement h2 { font-size: 1.4rem; margin: 2rem 0 .5rem; }
 .statement p { margin: .6rem 0; }
 .statement time { display: block; color: #465978; margin-block: .6rem 2rem; }
 .statement address { font-style: normal; font-weight: 650; }
+
+
+/* Keep the launcher in the header flow, including at text-only zoom. */
+html[data-enlarged] { font-size: calc(100% * var(--text-scale)) !important; }
+body header, body header .bar, body header nav, body header .nav-links {
+  flex-wrap: wrap;
+  height: auto;
+  max-height: none;
+  overflow: visible;
+}
+body header.bound { min-height: 80px; }
+body header nav, body header .nav-links {
+  row-gap: 4px;
+  max-width: 100%;
+  white-space: normal;
+}
+body header :is(.brand, .logo, nav a) { max-width: 100%; white-space: normal; }
+body header nav { padding-block: 6px; }
+@media (max-width: 780px) {
+  body header.bound, body .top .bar { min-height: 62px; gap: 0 10px; padding-block: 6px; }
+  body header.bound nav, body .top .bar nav { column-gap: 12px; padding-block: 0; }
+}
+@media (max-width: 570px) {
+  body header.bound, body .top .bar { justify-content: center; }
+  body header.bound nav, body .top .bar nav {
+    width: 100%;
+    justify-content: center;
+    column-gap: 10px;
+  }
+  body header.bound .locale, body .top .bar .locale { padding-inline-start: 9px; }
+}
+#access-open[hidden], #access-panel:not([open]) { display: none !important; }
+#access-open, #access-panel button, #access-panel select {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  min-height: 44px;
+  max-width: 100%;
+  width: auto;
+  border: 1px solid #667a98;
+  border-radius: 8px;
+  font: 700 1em/1.35 system-ui, sans-serif;
+  color: white;
+  background: #142440;
+  cursor: pointer;
+  overflow-wrap: anywhere;
+}
+#access-open {
+  font-size: .9rem;
+  border-color: #92add2;
+  border-radius: 24px;
+  flex-shrink: 0;
+}
+#access-open svg {
+  flex: none;
+  width: 22px;
+  height: 22px;
+  stroke: currentColor;
+  stroke-width: 2;
+  fill: none;
+  stroke-linecap: round;
+}
+#access-open:hover, #access-panel button:hover { background: #234a80; color: white; }
+#access-panel {
+  box-sizing: border-box;
+  position: fixed;
+  inset: 0;
+  width: min(27em, 94vw);
+  max-width: 94vw;
+  height: fit-content;
+  max-height: 90vh;
+  max-height: 90dvh;
+  margin: auto;
+  padding: 18px;
+  overflow: auto;
+  overscroll-behavior: contain;
+  color-scheme: light;
+  color: #142440;
+  background: white;
+  font: 500 1rem/1.5 system-ui, sans-serif;
+  letter-spacing: normal;
+  border: 1px solid #667a98;
+  border-radius: 14px;
+  overflow-wrap: anywhere;
+}
+#access-panel[open], #access-panel form { display: block; }
+#access-panel::backdrop { background: rgb(0 6 18 / 72%); }
+#access-panel form { margin: 0; padding: 0; color: inherit; background: inherit; }
+#access-panel div, #access-panel label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding-block: 10px;
+  min-height: 44px;
+  flex-wrap: wrap;
+}
+#access-panel div, #access-panel label:first-of-type { justify-content: space-between; }
+#access-panel label { cursor: pointer; border-top: 1px solid #bac6d6; }
+#access-panel input { flex: none; width: 23px; height: 23px; margin: 0; accent-color: #174f99; }
+#access-panel select { color: #142440; background: white; }
+#access-panel strong { color: inherit; font: 800 1.25em/1.3 system-ui, sans-serif; }
+#access-panel a { color: #124faa; text-decoration: underline; padding-block: 8px; }
+#access-panel :focus-visible, #access-open:focus-visible {
+  outline: 3px solid #0749ad;
+  outline-offset: 2px;
+  box-shadow: 0 0 0 6px white;
+}
+html[data-links] body a[href] {
+  text-decoration: underline !important;
+  text-underline-offset: .16em;
+  text-decoration-thickness: .1em !important;
+}
+html[data-motion], html[data-motion] body, html[data-motion] body *,
+html[data-motion] body *::before, html[data-motion] body *::after {
+  scroll-behavior: auto !important;
+  transition: none !important;
+  animation: none !important;
+}
+@media not (forced-colors: active) {
+  html[data-contrast], html[data-contrast] body {
+    background: black !important;
+    color-scheme: dark;
+  }
+  html[data-contrast] body * {
+    color: white !important;
+    border-color: white !important;
+    text-shadow: none !important;
+  }
+  html[data-contrast] body :is(header, footer, section, article, main, nav, dialog, form, label,
+    h1, h2, h3, h4, p, a, summary, button, select, small, strong, time, address, li, bdi, .frames span, .summary-card, .meta-item) {
+    background-color: black !important;
+  }
+  html[data-contrast] body :is(a, a *, button, button *, summary) { color: #ffed73 !important; }
+  html[data-contrast] body :is(button, select, input) { border: 2px solid white !important; }
+  html[data-contrast] body :is([aria-current="page"], [aria-current="true"]) {
+    outline: 3px solid #ffed73;
+    outline-offset: -3px;
+  }
+  html[data-contrast] body :focus-visible {
+    outline: 3px solid #48ffff !important;
+    outline-offset: 2px !important;
+    box-shadow: 0 0 0 6px black !important;
+  }
+}
+.access-only { padding: 8px 5%; text-align: end; }
+
+body .spoken {
+  text-transform: none;
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  clip-path: inset(50%);
+  overflow: hidden;
+  white-space: nowrap;
+}
+body h1#hero-title .visual, body h2.wordmark .visual { display: inline; color: inherit; }

@@ -4,8 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>접근성 안내 | Aura TV</title>
-  <link rel="stylesheet" href="/assets/accessibility.css">
-</head>
+  <link rel="stylesheet" href="/assets/accessibility.css?v=3">
+  <script defer src="/assets/preferences.js"></script>
+  </head>
 <body class="statement">
   <a class="access-skip" href="#content">본문 바로가기</a>
   <header>
@@ -13,7 +14,11 @@
       <a href="/ko/privacy/" dir="ltr">Aura TV</a>
       <a href="/accessibility/" lang="en" hreflang="en">English</a>
       <a href="/he/accessibility/" lang="he" hreflang="he">עברית</a>
-    </nav>
+      <button id="access-open" type="button" hidden aria-haspopup="dialog">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10.8"/><circle cx="12" cy="6.2" r="1.4" fill="currentColor" stroke="none"/><path d="M6 9l6 1 6-1m-6 1v4m-3 4 3-4 3 4"/></svg>
+          접근성
+        </button>
+      </nav>
   </header>
   <main id="content" tabindex="-1">
     <h1>접근성 안내</h1>
@@ -22,8 +27,9 @@
     <p>모든 서비스는 온라인으로만 제공되며 방문 접수는 운영하지 않습니다.</p>
     <h2>사이트 이용 방법</h2>
     <p>페이지 상단에서 Tab 키를 누르면 본문 바로가기 링크가 표시됩니다. Enter 키로 본문으로 이동하세요. Tab과 Shift+Tab으로 링크와 버튼 사이를 이동할 수 있으며 키보드 초점은 테두리로 표시됩니다. 브라우저의 확대 기능도 사용할 수 있습니다.</p>
+    <p>페이지 상단의 접근성 메뉴에서 글자를 최대 200%까지 확대하고 고대비, 링크 밑줄, 동작 줄이기를 설정할 수 있습니다. 로컬 저장소를 사용할 수 있으면 이 브라우저에 사이트별로 설정이 저장됩니다. 설정 초기화를 선택하면 삭제됩니다.</p>
     <h2>검토 중인 항목</h2>
-    <p>화면 읽기 프로그램을 사용한 검사가 아직 끝나지 않았습니다. 앱 스토어 등 외부 서비스는 이용 방식이 다를 수 있습니다.</p>
+    <p>Firefox와 Orca에서 일부 키보드 탐색 및 화면 읽기 안내를 확인했습니다. 다른 브라우저와 화면 읽기 프로그램 조합은 추가 검사가 필요합니다. 앱 스토어 등 외부 서비스는 이용 방식이 다를 수 있습니다.</p>
     <h2>불편 신고 및 대체 형식 요청</h2>
     <p>작업에 도움이 필요하거나 다른 형식의 자료가 필요하면 페이지 주소와 어려움을 겪은 단계를 이메일로 보내 주세요. 개인 정보, 비밀번호 또는 액세스 토큰을 보내지 마세요.</p>
     <address><a dir="ltr" href="mailto:auratv@mesikalabs.com?subject=Accessibility%20-%20auratv">auratv@mesikalabs.com</a></address>

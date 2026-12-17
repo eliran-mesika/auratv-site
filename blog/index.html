@@ -33,8 +33,9 @@
     footer { padding: 42px 0; color: var(--muted); }
     @media (max-width: 640px) { h1 { font-size: 2.65rem; line-height: 1.02; } }
   </style>
-  <link rel="stylesheet" href="/assets/accessibility.css">
-</head>
+  <link rel="stylesheet" href="/assets/accessibility.css?v=3">
+  <script defer src="/assets/preferences.js"></script>
+  </head>
 <body>
   <a class="access-skip" href="#content">Skip to content</a>
   <header>
@@ -44,7 +45,11 @@
       <a href="../support/">Support</a>
       <a href="../privacy/">Privacy</a>
       <a href="feed.json">Feed</a>
-    </nav>
+      <button id="access-open" type="button" hidden aria-haspopup="dialog">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10.8"/><circle cx="12" cy="6.2" r="1.4" fill="currentColor" stroke="none"/><path d="M6 9l6 1 6-1m-6 1v4m-3 4 3-4 3 4"/></svg>
+          Accessibility
+        </button>
+      </nav>
   </header>
   <main id="content" tabindex="-1">
     <section class="hero">

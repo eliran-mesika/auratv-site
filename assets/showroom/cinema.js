@@ -39,7 +39,7 @@
     image.src = link.href.replace(".jpg", "-960.webp");
     backdrop.style.backgroundPosition = position(featured[active]);
     $(".opening").style.setProperty("--lit", colors[active]);
-    if (motion.matches && backdrop.animate)
+    if (!document.documentElement.hasAttribute("data-motion") && motion.matches && backdrop.animate)
       backdrop.animate([{ opacity: 0.1 }, {}], { duration: 420, easing: "ease-out" });
   }
 

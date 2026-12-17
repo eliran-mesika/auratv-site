@@ -25,9 +25,10 @@
     <link rel="icon" type="image/png" sizes="16x16" href="../assets/favicon-16.png">
     <link rel="apple-touch-icon" sizes="180x180" href="../assets/apple-touch-icon.png">
     <link rel="manifest" href="../site.webmanifest">
-    <link rel="stylesheet" href="../assets/policy.css">
-  <link rel="stylesheet" href="/assets/accessibility.css">
-</head>
+    <link rel="stylesheet" href="../assets/policy.css?v=3">
+  <link rel="stylesheet" href="/assets/accessibility.css?v=3">
+  <script defer src="/assets/preferences.js"></script>
+  </head>
 <body>
     <a class="skip-link" href="#content">Skip to content</a>
     <header class="site-header">
@@ -42,7 +43,11 @@
                 <a href="../support/">Support</a>
                 <a href="../privacy/">Privacy</a>
             </div>
-        </nav>
+          <button id="access-open" type="button" hidden aria-haspopup="dialog">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10.8"/><circle cx="12" cy="6.2" r="1.4" fill="currentColor" stroke="none"/><path d="M6 9l6 1 6-1m-6 1v4m-3 4 3-4 3 4"/></svg>
+          Accessibility
+        </button>
+      </nav>
     </header>
 
     <main id="content" tabindex="-1" class="policy-shell">
