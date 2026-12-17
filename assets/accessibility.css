@@ -157,7 +157,16 @@ body header nav { padding-block: 6px; }
   overflow-wrap: anywhere;
 }
 #access-panel[open], #access-panel form { display: block; }
-#access-panel::backdrop { background: rgb(0 6 18 / 72%); }
+#access-panel[open] { z-index: 10002; overscroll-behavior: contain; }
+html:has(#access-panel[open]) { overflow: hidden; }
+body:has(> #access-panel[open])::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 10001;
+  background: rgb(0 6 18 / 72%);
+  pointer-events: auto;
+}
 #access-panel form { margin: 0; padding: 0; color: inherit; background: inherit; }
 #access-panel div, #access-panel label {
   display: flex;
