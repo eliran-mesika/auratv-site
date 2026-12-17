@@ -2,7 +2,7 @@
   const root = document.documentElement;
   const trigger = document.querySelector("#access-open");
   const panel = document.createElement("dialog");
-  if (!trigger || !panel.showModal) return;
+  if (!trigger || !panel.show) return;
 
   const [title, close, size, contrast, links, motion, reset, statement, done, hint] = {
     en: ["Accessibility", "Close", "Text size", "High contrast", "Underline links", "Reduce motion",
@@ -18,6 +18,7 @@
   const path = { en: "/", he: "/he/", ko: "/ko/" }[root.lang];
   panel.id = "access-panel";
   trigger.setAttribute("aria-controls", panel.id);
+  panel.setAttribute("aria-modal", "true");
   panel.setAttribute("aria-labelledby", "access-title");
   // Supply a short description so readers do not assemble one from every control.
   panel.setAttribute("aria-describedby", "access-hint");
@@ -75,11 +76,39 @@
     try { localStorage.removeItem(key); } catch { /* Page only. */ }
     status.textContent = done;
   };
+  // Native modal inertness rebuilds the NVDA browse buffer at the skip link
+  // on dismissal. Keep that buffer stable and isolate input while open.
+  const first = form.querySelector("button[autofocus]");
+  const last = form.querySelector("a");
+  document.addEventListener("keydown", event => {
+    if (!panel.open || event.defaultPrevented || event.isComposing) return;
+    if (event.key === "Escape") {
+      event.preventDefault();
+      panel.close();
+    } else if (event.key === "Tab" && event.target === (event.shiftKey ? first : last)) {
+      event.preventDefault();
+      (event.shiftKey ? last : first).focus();
+    }
+  });
+  document.addEventListener("focusin", event => {
+    if (panel.open && !panel.contains(event.target)) first.focus();
+  }, true);
+  document.addEventListener("pointerdown", event => {
+    if (panel.open && !panel.contains(event.target)) event.preventDefault();
+  }, true);
+  document.addEventListener("click", event => {
+    if (panel.open && !panel.contains(event.target)) {
+      event.preventDefault();
+      event.stopImmediatePropagation();
+    }
+  }, true);
   trigger.onclick = () => {
     status.textContent = "";
-    panel.showModal();
+    panel.show();
     panel.scrollTop = 0;
   };
-  panel.addEventListener("close", () => trigger.focus());
+  panel.addEventListener("close", () => {
+    if (!panel.open && document.activeElement !== trigger) trigger.focus();
+  });
   trigger.hidden = false;
 })();

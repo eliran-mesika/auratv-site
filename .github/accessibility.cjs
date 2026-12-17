@@ -68,6 +68,19 @@ async function preferences(page, language) {
   assert.equal(await panel.getAttribute('aria-describedby'), 'access-hint');
   assert.equal(await panel.locator('a').getAttribute('href'), target);
   assert(await panel.locator('button[autofocus]').evaluate(e => e === document.activeElement));
+  assert.equal(await panel.getAttribute('aria-modal'), 'true');
+  await page.keyboard.press('Shift+Tab');
+  assert(await panel.locator('a').evaluate(e => e === document.activeElement));
+  await page.keyboard.press('Tab');
+  assert(await panel.locator('button[autofocus]').evaluate(e => e === document.activeElement));
+  await open.focus();
+  assert(await panel.locator('button[autofocus]').evaluate(e => e === document.activeElement));
+  assert(await open.evaluate(e => {
+    const r = e.getBoundingClientRect();
+    return !e.contains(document.elementFromPoint(r.x + r.width / 2, r.y + r.height / 2));
+  }));
+  await page.mouse.click(2, 2);
+  assert(await panel.locator('button[autofocus]').evaluate(e => e === document.activeElement));
   await scan(page, 'settings');
   await page.keyboard.press('Tab');
   assert(await size.evaluate(e => e === document.activeElement));
