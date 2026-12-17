@@ -5,6 +5,7 @@ body :focus-visible {
   outline-offset: 2px;
   box-shadow: 0 0 0 6px white;
 }
+body .skip-link:not(:focus),
 body .access-skip:not(:focus) {
   position: absolute;
   width: 1px;
@@ -236,3 +237,49 @@ body .spoken {
   white-space: nowrap;
 }
 body h1#hero-title .visual, body h2.wordmark .visual { display: inline; color: inherit; }
+
+/* A keyboard-accessible index that also works without client scripts. */
+#site-map {
+  display: block;
+  width: auto;
+  margin: 0;
+  padding: .5rem 1rem;
+  background: #101d32;
+  color: #fff;
+  font: 500 1rem/1.5 system-ui, sans-serif;
+  letter-spacing: normal;
+  text-align: start;
+}
+#site-map summary {
+  display: list-item;
+  list-style: disclosure-closed inside;
+  width: fit-content;
+  margin: auto;
+  padding: .75rem;
+  cursor: pointer;
+  font: inherit;
+  color: inherit;
+}
+#site-map[open] summary { list-style-type: disclosure-open; }
+#site-map summary::after { content: none; }
+#site-map ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+  gap: .5rem 1.5rem;
+  max-width: 72rem;
+  margin: .75rem auto;
+  padding: 0;
+  list-style: none;
+}
+#site-map li { display: block; margin: 0; padding: 0; }
+#site-map a {
+  display: block;
+  padding-block: .625rem;
+  color: #fff;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+  overflow-wrap: anywhere;
+  white-space: normal;
+  font: inherit;
+}
+#site-map a:hover, #site-map summary:hover { text-decoration: underline double; }
