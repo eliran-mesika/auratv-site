@@ -120,9 +120,12 @@
 
         <h2>Network requests and source security</h2>
         <p>
-            Aura TV connects to playlist, guide, logo, metadata, and stream URLs that users provide. Some user-provided
-            sources may use HTTP instead of HTTPS. Aura TV cannot guarantee encryption in transit for third-party
-            source URLs or media streams controlled by the user or their provider.
+            Aura TV connects to the playlists, guides, artwork, metadata and streams you select. Starting with
+            version 1.3.1 on iOS and Android, network sources require HTTPS. Older versions and other platforms
+            may still use HTTP. Ask your provider for a direct HTTPS address if a saved source stops working.
+            On supported Google Play builds, Aura TV also requests a version policy from auratv.mesikalabs.com
+            over HTTPS on launch and resume. The request does not include your library, login, device ID
+            or playlist URLs.
         </p>
 
         <h2>Purchases and subscriptions</h2>
