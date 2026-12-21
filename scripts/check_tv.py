@@ -12,7 +12,10 @@ routes = {'en':'google-tv/', 'he':'he/google-tv/'}
 for lang, route in routes.items():
     text = (root / route / 'index.html').read_text()
     assert site + route in urls and f'rel="canonical" href="{site}{route}"' in text
-    assert f'lang="{lang}"' in text and ('dir="rtl"' in text) == (lang == 'he')
+    # Localized navigation can contain Hebrew links on the English page.
+    document = re.search(r'<html\b[^>]*>', text).group()
+    direction = 'rtl' if lang == 'he' else 'ltr'
+    assert f'lang="{lang}"' in document and f'dir="{direction}"' in document
     assert 'Aura TV: IPTV Player' in text and 'Eliran Mesika' in text
     assert 'https://play.google.com/store/apps/details?id=com.aura.tv"' in text
     for other, target in routes.items():
