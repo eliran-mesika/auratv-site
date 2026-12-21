@@ -64,6 +64,7 @@
     <script defer src="/assets/showroom/cinema.js?v=3"></script>
     <link rel="stylesheet" href="/assets/showroom/app.css?v=3" />
     <script defer src="/assets/showroom/showcase.js?v=3"></script>
+    <link rel="stylesheet" href="/assets/film/film.css">
     <link rel="stylesheet" href="/assets/accessibility.css?v=6">
     <script defer src="/assets/preferences.js?v=5"></script>
   </head>
@@ -78,7 +79,7 @@
             ><img src="/assets/showroom/icon.webp" width="44" height="44" alt="" />Aura TV</a
           >
           <nav aria-label="Main">
-            <a class="wide" href="#screenshots">Screens</a><a href="/blog/">Blog</a
+            <a class="wide" href="#trailer">Trailer</a><a class="wide" href="#screenshots">Screens</a><a href="/blog/">Blog</a
             ><a href="/support/">Support</a><a class="locale" hreflang="he" lang="he" href="/he/">עברית</a>
             <button id="access-open" type="button" hidden aria-haspopup="dialog">
           <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10.8"/><circle cx="12" cy="6.2" r="1.4" fill="currentColor" stroke="none"/><path d="M6 9l6 1 6-1m-6 1v4m-3 4 3-4 3 4"/></svg>
@@ -162,6 +163,24 @@
           </div>
         </div>
       </div>
+      <section class="bound" id="trailer" aria-labelledby="film-heading">
+        <div>
+          <p class="film-info">Trailer · 16 seconds · Demo playlist</p>
+          <h2 id="film-heading">Save a favorite on Google TV</h2>
+          <p>Find the gold outline and hold OK on your remote. The channel appears at the top of your list in Favorites.</p>
+          <details>
+            <summary>Read the video description</summary>
+            <p>A rotating remote gives way to a gallery of illustrations. A gold frame settles on the whale. On the Google TV demo screen, Blue Current has the same outline. A click sounds as the OK button is held. A star appears beside Blue Current in Favorites.</p>
+            <p>The remote and gallery are illustrations. Aura TV plays your own authorized playlist. No channels or content are included.</p>
+            <a class="guide" href="/assets/film/follow-the-gold.mp4">Open the video file (MP4)</a>
+          </details>
+        </div>
+        <video aria-labelledby="film-heading" controls playsinline preload="none" width="1280" height="720"
+               poster="/assets/film/dial.jpg" src="/assets/film/follow-the-gold.mp4">
+          <track kind="captions" src="/assets/film/en.vtt" srclang="en" label="English" default />
+          <track kind="captions" src="/assets/film/he.vtt" srclang="he" label="עברית" />
+        </video>
+      </section>
       <section class="story bound" aria-labelledby="story-title">
         <div>
           <h2 id="story-title">One minute to kickoff.</h2>
