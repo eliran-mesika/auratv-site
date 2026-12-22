@@ -23,4 +23,8 @@
   <url><loc>https://auratv.mesikalabs.com/he/m3u/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://auratv.mesikalabs.com/he/xtream/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://auratv.mesikalabs.com/he/epg/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://auratv.mesikalabs.com/pt-br/</loc></url>
+  <url><loc>https://auratv.mesikalabs.com/pt-br/accessibility/</loc></url>
+  <url><loc>https://auratv.mesikalabs.com/id/</loc></url>
+  <url><loc>https://auratv.mesikalabs.com/id/accessibility/</loc></url>
 </urlset>

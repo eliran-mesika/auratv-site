@@ -11,11 +11,15 @@
     he: ["נגישות", "סגירה", "גודל טקסט", "ניגודיות גבוהה", "קו תחתון לקישורים", "הפחתת תנועה",
       "איפוס הגדרות", "הצהרת נגישות", "ההגדרות אופסו",
       "השינויים חלים מיד. לסגירה לחצו על מקש Escape."],
+    "pt-br": ["Acessibilidade", "Fechar", "Tamanho do texto", "Alto contraste", "Sublinhar links", "Reduzir movimento",
+      "Redefinir", "Declaração de acessibilidade", "Ajustes redefinidos", "Os ajustes são imediatos. Pressione Esc para fechar."],
+    id: ["Aksesibilitas", "Tutup", "Ukuran teks", "Kontras tinggi", "Garis bawahi tautan", "Kurangi gerakan",
+      "Atur ulang", "Pernyataan aksesibilitas", "Setelan diatur ulang", "Perubahan langsung berlaku. Tekan Esc untuk menutup."],
     ko: ["접근성", "닫기", "글자 크기", "고대비", "링크 밑줄", "동작 줄이기",
       "설정 초기화", "접근성 안내", "설정이 초기화되었습니다",
       "변경 사항은 즉시 적용됩니다. 닫으려면 Esc 키를 누르세요."],
   }[root.lang];
-  const path = { en: "/", he: "/he/", ko: "/ko/" }[root.lang];
+  const path = { en: "/", he: "/he/", ko: "/ko/", "pt-br": "/pt-br/", id: "/id/" }[root.lang];
   panel.id = "access-panel";
   trigger.setAttribute("aria-controls", panel.id);
   panel.setAttribute("aria-modal", "true");
